@@ -1,0 +1,1538 @@
+[
+  {
+    "id": 1,
+    "titulo": "Garagem fechada",
+    "enigma": "Encontraram um casal nu, abraçado, morto dentro de um carro. A culpa foi da vizinha fofoqueira.",
+    "solucao": "Os dois eram amantes e se encontravam no carro, dentro da garagem dela, com o motor ligado por causa do frio. A vizinha viu os dois entrando e trancou o portão por fora, para que o marido os flagrasse quando chegasse. O monóxido de carbono chegou antes do marido.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 2,
+    "titulo": "Noite de núpcias",
+    "enigma": "Na noite de núpcias, a noiva tirou o vestido. Minutos depois, o noivo se jogou da janela.",
+    "solucao": "Nas costas dela havia uma mancha de nascença idêntica à dele, a mesma do pai dele, que tinha fama de mulherengo. Ele entendeu na hora que tinha casado (e dormido, muitas vezes, durante o noivado) com a própria meia-irmã.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 3,
+    "titulo": "Prato do dia",
+    "enigma": "O restaurante ganhou uma estrela no guia no mesmo dia em que o sócio do chef desapareceu.",
+    "solucao": "O sócio ia vender a parte dele e fechar o restaurante. O chef o matou na véspera da visita do crítico e serviu no menu degustação. O crítico elogiou 'a carne de textura inédita'.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 1,
+    "classificacao": 16
+  },
+  {
+    "id": 4,
+    "titulo": "Álibi felpudo",
+    "enigma": "Um homem algemado nu à cama de um motel foi a salvação da defesa dele no tribunal.",
+    "solucao": "Ele foi acusado de um assassinato cometido naquela noite. Mas a amante o tinha algemado à cama, brigado com ele e ido embora levando a chave. Ele passou a noite toda preso até a camareira encontrá-lo de manhã, e o motel tinha câmera no corredor. Álibi perfeito e humilhante, lido em voz alta para a esposa no tribunal.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 5,
+    "titulo": "Visita íntima",
+    "enigma": "Ela esperou dez anos pela visita íntima. Saiu de lá viúva.",
+    "solucao": "Querendo impressionar, o marido comprou um estimulante contrabandeado de um colega de cela, que tinha sido veterinário. Era dose para cavalo. Ele enfartou no meio do ato.",
+    "tags": [
+      "picante",
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 101,
+    "titulo": "Coordenadas",
+    "enigma": "A namorada tatuou no braço as coordenadas que ele escolheu como 'o lugar onde minha vida recomeçou'. Uma semana depois, ele estava preso.",
+    "solucao": "Ela postou a tatuagem e um seguidor curioso jogou os números no mapa: davam numa clareira de mata fechada. Ele achou graça em escolher o lugar onde tinha enterrado a primeira esposa, que estava 'desaparecida' havia quinze anos. A polícia cavou exatamente ali.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 3,
+    "classificacao": 16
+  },
+  {
+    "id": 102,
+    "titulo": "Prótese",
+    "enigma": "O marido jurou que ela tinha fugido com outro. Três anos depois, os seios dela o desmentiram.",
+    "solucao": "Um corpo sem rosto nem digitais apareceu num rio, irreconhecível. Mas próteses de silicone têm número de série registrado pelo fabricante e pelo cirurgião. O número levou ao nome dela, e a fuga com o amante virou homicídio.",
+    "tags": [
+      "pesada",
+      "picante"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 103,
+    "titulo": "Maratona",
+    "enigma": "Os vizinhos reclamaram dos gemidos do casal do 302 todas as noites durante um mês. A mulher estava morta havia um mês.",
+    "solucao": "O marido a matou e passou a tocar, todas as noites e no volume máximo, os vídeos íntimos que os dois tinham gravado, para que o prédio inteiro jurasse que ela estava viva. Ele foi pego quando uma vizinha comentou na reunião de condomínio que era sempre a mesma sequência, com os mesmos gritos, no mesmo minuto.",
+    "tags": [
+      "pesada",
+      "picante"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 104,
+    "titulo": "Sorriso de outro",
+    "enigma": "O corpo carbonizado foi identificado pela arcada dentária como sendo do dentista. O dentista estava vivo.",
+    "solucao": "Ele queria o seguro de vida e sumir. Matou um paciente da mesma altura, queimou o corpo no próprio carro e trocou as fichas no arquivo do consultório: a radiografia do paciente passou a ter o nome dele. Caiu quando o verdadeiro dentista da família da vítima reconheceu uma coroa de ouro que ele mesmo tinha feito.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 3,
+    "classificacao": 16
+  },
+  {
+    "id": 105,
+    "titulo": "Cinzas",
+    "enigma": "Ele pediu que as cinzas fossem jogadas no mar. A viúva foi presa antes de chegar à praia.",
+    "solucao": "Depois da cremação, o operador peneirou os restos atrás de metais, como sempre faz, e achou uma bala deformada. O atestado dizia infarto e tinha sido assinado pelo médico da família, que era amante da viúva.",
+    "tags": [
+      "pesada",
+      "picante"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 106,
+    "titulo": "Presente de aniversário",
+    "enigma": "Uma garota ganhou um kit de DNA de aniversário. No Natal, o pai dela estava preso.",
+    "solucao": "Ela mandou a saliva para um site de genealogia só para descobrir de onde vinha a família. A polícia comparava ali o DNA de um estuprador e assassino nunca identificado, e o perfil dela bateu como filha do criminoso. O homem que lhe deu o presente tinha matado três mulheres antes de ela nascer.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 16
+  },
+  {
+    "id": 107,
+    "titulo": "Óleo de massagem",
+    "enigma": "A amante morreu de choque anafilático no motel. A esposa estava a 300 quilômetros dali.",
+    "solucao": "A esposa descobriu o caso e, fuçando as redes da amante, viu que ela tinha alergia grave a amendoim. Trocou o óleo de massagem que o marido sempre levava nos encontros por um feito com óleo de amendoim. Bastou a amante pôr a boca onde não devia.",
+    "tags": [
+      "pesada",
+      "picante"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 108,
+    "titulo": "Encenação dupla",
+    "enigma": "A viúva era a principal suspeita porque a cena do crime tinha provas demais.",
+    "solucao": "Ela matou o marido e montou um suicídio perfeito. Depois leu a apólice e viu que o seguro não pagava suicídio nos dois primeiros anos. Voltou e remontou tudo como um assalto, sem desfazer a primeira cena. A perícia achou uma carta de despedida e uma janela arrombada no mesmo quarto.",
+    "tags": [
+      "absurda"
+    ],
+    "dificuldade": 3,
+    "classificacao": 12
+  },
+  {
+    "id": 109,
+    "titulo": "Ao vivo",
+    "enigma": "Mais de mil pessoas viram o assassinato dela enquanto acontecia. Várias mandaram gorjeta.",
+    "solucao": "Ela era camgirl e fazia transmissões ao vivo com encenações pedidas pelos fãs. Quando um homem invadiu o quarto e a atacou, o público achou que era mais um roteiro pago e caprichado. Só chamaram a polícia quando ele desligou a câmera sem se despedir.",
+    "tags": [
+      "pesada",
+      "picante"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 110,
+    "titulo": "Herói do plantão",
+    "enigma": "Um enfermeiro reanimou mais de quarenta pacientes em um ano. Foi preso justamente por isso.",
+    "solucao": "Ele injetava potássio nos pacientes para provocar paradas cardíacas e depois os salvava na frente da equipe para ser aplaudido. Nem todos voltavam. A estatística chamou atenção: as paradas só aconteciam nos plantões dele.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 1,
+    "classificacao": 16
+  },
+  {
+    "id": 111,
+    "titulo": "Coroa adiantada",
+    "enigma": "A coroa de flores com 'Saudades eternas' chegou ao velório. O sócio do falecido saiu algemado de lá.",
+    "solucao": "A floricultura registra a data e a hora de cada pedido. O sócio encomendou a coroa na noite anterior à morte, horas antes de o homem 'cair' da escada do escritório. Ele quis parecer atencioso e esqueceu que ninguém sabia ainda que haveria um velório.",
+    "tags": [
+      "absurda"
+    ],
+    "dificuldade": 1,
+    "classificacao": 12
+  },
+  {
+    "id": 112,
+    "titulo": "Prisão domiciliar",
+    "enigma": "Ele cumpria prisão domiciliar com tornozeleira eletrônica. Foi a própria tornozeleira que mostrou à polícia onde estava o corpo do sócio desaparecido.",
+    "solucao": "O sócio foi visitá-lo em casa e nunca mais foi visto. A defesa dele usou o GPS da tornozeleira como álibi: ele nunca tinha saído de casa. Mas o registro mostrava que ele passou três horas parado no mesmo ponto do quintal, de madrugada, na noite do sumiço. A polícia cavou exatamente ali.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 16
+  },
+  {
+    "id": 113,
+    "titulo": "Viúva consolada",
+    "enigma": "Um homem foi ao próprio velório disfarçado de velhinha. Foi preso por ciúmes.",
+    "solucao": "Ele forjou a própria morte com a mulher para ganhar o seguro, usando o corpo de um morador de rua que ele matou e queimou. Foi ao velório escondido para ver o show. Lá descobriu que o 'amigo' que consolava a viúva com beijos era amante dela havia anos, perdeu a cabeça e arrancou a peruca no meio do salão.",
+    "tags": [
+      "absurda",
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 114,
+    "titulo": "Canal 3",
+    "enigma": "Ele confessou o crime para a amante, sussurrando na cama, com a porta trancada. A vizinha ouviu tudo.",
+    "solucao": "A babá eletrônica da vizinha, que tinha um bebê recém-nascido, operava na mesma frequência que a dele. Ela acordou para ver o filho e escutou, no aparelho, o vizinho contando onde tinha jogado o corpo da esposa. Gravou com o celular.",
+    "tags": [
+      "pesada",
+      "picante"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 115,
+    "titulo": "Cobertor elétrico",
+    "enigma": "A autópsia disse que ela morreu às 22h. Às 22h, o marido jantava com trinta testemunhas. Ele foi condenado.",
+    "solucao": "Ele a matou às 17h e enrolou o corpo num cobertor elétrico no máximo antes de sair. O corpo esfriou mais devagar, empurrando a hora estimada da morte para quando ele já tinha álibi. A perita estranhou a marca quadriculada na pele e um cobertor ligado numa noite de janeiro a 35 graus.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 3,
+    "classificacao": 16
+  },
+  {
+    "id": 116,
+    "titulo": "Personal",
+    "enigma": "A mulher deu de presente ao marido sedentário um personal trainer. Seis meses depois, era viúva e rica.",
+    "solucao": "O personal era amante dela. Ele levou o homem, cardíaco e fumante, a treinos cada vez mais brutais e 'vitaminas' cheias de estimulante. O infarto veio na esteira, com o personal cronometrando.",
+    "tags": [
+      "pesada",
+      "picante"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 117,
+    "titulo": "Detalhe de ficção",
+    "enigma": "Um escritor de suspense foi preso por causa do capítulo 7 do próprio livro.",
+    "solucao": "No livro, a vítima aparece com uma frase escrita de batom na coxa. Isso tinha acontecido de verdade num crime sem solução, e a polícia nunca divulgou esse detalhe. Só o assassino podia saber.",
+    "tags": [
+      "pesada",
+      "picante"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 118,
+    "titulo": "Pescado",
+    "enigma": "Um pescador limpou o peixe e chamou a polícia. Uma viúva foi presa.",
+    "solucao": "Dentro do peixe havia um dedo com uma aliança gravada por dentro: um nome e uma data de casamento. A mulher dizia que o marido tinha abandonado a família. Na verdade, ela o tinha esquartejado e jogado no mar.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 1,
+    "classificacao": 16
+  },
+  {
+    "id": 119,
+    "titulo": "Três horas de luxo",
+    "enigma": "O assassino levou apenas um olho da vítima. Ficou milionário por três horas.",
+    "solucao": "A vítima era sócia de uma corretora de criptomoedas e o cofre digital liberava transferências com leitura de íris. O assassino usou o olho no leitor, que não checava se o dono estava vivo, e transferiu tudo. Três horas depois, o outro sócio percebeu, a corretora reverteu a operação e a conta de destino levou a polícia até ele.",
+    "tags": [
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 16
+  },
+  {
+    "id": 120,
+    "titulo": "Coração delator",
+    "enigma": "Ele jurou que dormia quando a casa pegou fogo com a mulher dentro. O coração dele o desmentiu.",
+    "solucao": "Ele usava marca-passo, que registra os batimentos minuto a minuto. Os dados mostraram o coração acelerado e ele ativo durante meia hora antes do incêndio, enquanto espalhava gasolina. Na hora que ele disse ter acordado com a fumaça, o coração já estava assim havia muito tempo.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 16
+  },
+  {
+    "id": 121,
+    "titulo": "Bolso do paletó",
+    "enigma": "Uma semana depois do enterro, a viúva foi presa de madrugada no cemitério, com uma pá.",
+    "solucao": "Ela envenenou o marido pelo seguro de vida. Depois do enterro, viu no extrato que ele tinha jogado na loteria e descobriu que o número tinha sido sorteado. O bilhete estava no bolso do paletó com que ele foi enterrado. O vigia a pegou cavando, e a exumação revelou o veneno.",
+    "tags": [
+      "absurda",
+      "pesada"
+    ],
+    "dificuldade": 1,
+    "classificacao": 12
+  },
+  {
+    "id": 122,
+    "titulo": "Recorde pessoal",
+    "enigma": "O álibi dele era uma corrida de 10 km registrada no aplicativo. Foi exatamente o que o condenou.",
+    "solucao": "Enquanto ele matava a esposa, a amante pedalou com o celular dele pelo trajeto de sempre. O aplicativo registrou um ritmo de atleta olímpico para um homem que nunca tinha corrido abaixo de 6 minutos por quilômetro, e ainda com velocidade constante na subida.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 123,
+    "titulo": "O oitavo marido",
+    "enigma": "Ela foi viúva sete vezes sem levantar suspeitas. Foi presa por causa do oitavo marido, que estava vivíssimo.",
+    "solucao": "O oitavo era filho do terceiro marido e se casou com ela de propósito para provar que ela tinha matado o pai. Passou meses dando a comida dela para o gato escondido. Quando o gato morreu, ele mandou o corpo para análise e achou arsênico.",
+    "tags": [
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 16
+  },
+  {
+    "id": 124,
+    "titulo": "Leitura labial",
+    "enigma": "Ele confessou o assassinato no meio de um show de rock, com a certeza de que ninguém ouviria. Foi preso por uma surda.",
+    "solucao": "Ele contou tudo à amante, gritando no ouvido dela, achando que o barulho apagaria as palavras. A mulher ao lado era surda e lia lábios perfeitamente. Ela foi direto à delegacia na saída do show.",
+    "tags": [
+      "pesada",
+      "picante"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 125,
+    "titulo": "Brinquedo inteligente",
+    "enigma": "O marido tinha álibi para a hora do crime. Um vibrador acabou com ele.",
+    "solucao": "O legista estimou a morte entre 22h e 2h, e das 22h à 1h o marido estava numa mesa de pôquer com seis amigos. Mas o vibrador dela era conectado a um aplicativo, que registrou uso à 1h30. Ela ainda estava viva quando ele chegou em casa, à 1h45.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 201,
+    "titulo": "Baile de máscaras",
+    "enigma": "Numa festa de máscaras, ele viveu a melhor noite da vida com uma desconhecida. Na manhã seguinte, pediu o divórcio.",
+    "solucao": "Ele e a esposa foram escondidos à mesma festa de swing, cada um dizendo ao outro que estava viajando a trabalho. No fim da noite a 'desconhecida' tirou a máscara: era a esposa. Em quinze anos de casamento ela tinha recusado tudo o que acabara de fazer, com entusiasmo, com um estranho.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 202,
+    "titulo": "Caixão fechado",
+    "enigma": "O velório do avô teve que ser de caixão fechado, e ninguém da família teve coragem de explicar o motivo ao padre.",
+    "solucao": "O velho morreu de infarto depois de exagerar no estimulante sexual na casa da namorada de 30 anos. O efeito durou mais que ele: a ereção persistiu depois da morte e a funerária não conseguiu deixá-lo apresentável. A tampa ficou fechada e a namorada ficou no fundo da capela.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 203,
+    "titulo": "Quadro torto",
+    "enigma": "O dono do motel foi preso porque um hóspede tinha mania de arrumação.",
+    "solucao": "Incomodado com um quadro torto na parede da suíte, o hóspede foi endireitá-lo e encontrou uma lente atrás da moldura. O dono filmava os casais de todas as suítes e vendia os vídeos na internet. O hóspede era policial e estava ali com a amante, então a denúncia foi feita pela esposa dele, a quem ele precisou contar tudo.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 204,
+    "titulo": "Armário de hotel",
+    "enigma": "Um executivo foi encontrado morto dentro do armário do quarto de hotel, de lingerie de renda e com um cinto no pescoço. Não foi suicídio nem assassinato.",
+    "solucao": "Ele praticava asfixia erótica sozinho, prendendo o cinto na barra do armário para controlar a pressão. Desmaiou antes de conseguir soltar a fivela e o próprio peso do corpo fez o resto. Um acidente, mas que a família tentou de todo jeito registrar como infarto.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 205,
+    "titulo": "Diarista honesta",
+    "enigma": "A esposa perdeu a aliança dentro de casa. A diarista achou, devolveu na frente de todos, e o casamento acabou.",
+    "solucao": "A diarista trabalhava também na casa do vizinho e achou a aliança embaixo da cama dele. Achando que tinha caído do bolso de alguém, devolveu toda orgulhosa no almoço de domingo: 'Achei lá no quarto do seu Roberto, debaixo da cama!'. O marido estava na mesa.",
+    "tags": [
+      "picante"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 206,
+    "titulo": "Corpo no lago",
+    "enigma": "A polícia mergulhou dois dias num lago atrás de um corpo. Quando encontrou, soltou o suspeito e prendeu a esposa dele.",
+    "solucao": "Os vizinhos viram o homem jogar no lago, de madrugada, algo do tamanho de uma mulher embrulhado em plástico. Era uma boneca sexual de silicone, de altíssimo realismo, que a esposa o obrigou a jogar fora. Foi ela, com ciúme da boneca, que ligou para a polícia dizendo que ele tinha matado a amante. Acabou presa por falsa denúncia.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 207,
+    "titulo": "Banho de ouro",
+    "enigma": "Ela se pintou inteira de dourado para uma noite especial com o namorado. Não viu o amanhecer.",
+    "solucao": "Para realizar a fantasia dele, ela cobriu o corpo inteiro com tinta metálica, sem deixar nenhum pedaço de pele livre. Trancados num quarto abafado e sem ar-condicionado, os dois passaram horas na cama. A pele coberta não conseguia suar direito, a temperatura do corpo dela disparou e ela teve uma insolação fatal achando que era só cansaço.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 208,
+    "titulo": "Exame positivo",
+    "enigma": "O exame de DNA confirmou que ele era o pai do bebê. Mesmo assim, ele saiu de casa no mesmo dia.",
+    "solucao": "Ele tinha feito vasectomia anos antes, escondido da esposa, e só fez o exame para ter certeza. Mas tinha um irmão gêmeo idêntico, com DNA praticamente igual ao dele. O exame não tinha como diferenciar os dois, e só havia uma explicação para o resultado.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 3,
+    "classificacao": 18
+  },
+  {
+    "id": 209,
+    "titulo": "Frio de janeiro",
+    "enigma": "Num janeiro de 40 graus no Rio, um homem morreu de hipotermia a poucos metros da praia.",
+    "solucao": "Ele era amante da dona de um restaurante na orla e os dois se encontravam depois do expediente. Quando o marido dela chegou de surpresa, ele se escondeu pelado na câmara fria. O marido fechou o restaurante, trancou a câmara por fora sem olhar dentro e só abriu na manhã seguinte.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 210,
+    "titulo": "Testemunha muda",
+    "enigma": "Um assassino foi absolvido porque a única testemunha se recusou a depor, mesmo sabendo de tudo.",
+    "solucao": "A testemunha viu o crime pelado, escondido na varanda da amante, para onde tinha fugido quando o marido dela chegou. Depor significaria explicar o que fazia naquela varanda às três da manhã. E a promotora do caso era a esposa dele.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 211,
+    "titulo": "Salto 42",
+    "enigma": "Ela achou no carro do marido batom, peruca loira, meia-calça rasgada e um salto 42. Não existia outra mulher.",
+    "solucao": "O marido era drag queen e se apresentava toda quinta numa boate do centro, enquanto dizia que estava no futebol. O salto 42 era dele. Ela não pediu divórcio: pediu para ir à próxima apresentação, e hoje faz a maquiagem dele.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 212,
+    "titulo": "Cidade de rostos iguais",
+    "enigma": "O médico mais querido da cidade foi preso quando as crianças da cidade começaram a ficar parecidas demais com ele.",
+    "solucao": "Ele era especialista em fertilidade e, durante trinta anos, usou o próprio sêmen nas inseminações em vez do material dos doadores ou dos maridos. Quando os filhos adultos começaram a fazer testes de ancestralidade pela internet, descobriram dezenas de meios-irmãos. Alguns deles já tinham namorado entre si.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 3,
+    "classificacao": 18
+  },
+  {
+    "id": 213,
+    "titulo": "Venda nos olhos",
+    "enigma": "Ela gemeu um nome, de olhos vendados. O marido não disse nada, mas na semana seguinte o irmão dele desapareceu.",
+    "solucao": "Durante a brincadeira com a venda nos olhos, ela chamou pelo nome do cunhado. O marido entendeu que o caso entre os dois era antigo. Convidou o irmão para pescar no fim de semana e voltou sozinho, dizendo que o barco tinha virado.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 214,
+    "titulo": "Selfie no espelho",
+    "enigma": "Ela mandou uma foto sensual para o amante. Por causa dessa foto, o marido dela foi condenado por homicídio.",
+    "solucao": "Ela tirou a foto de lingerie diante do espelho do quarto, achando que o marido tinha viajado. No reflexo, pela janela, aparecia ele no quintal enterrando um saco grande, na mesma semana em que o sócio dele sumiu. O amante era o delegado responsável pelo desaparecimento.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 215,
+    "titulo": "Isca perfeita",
+    "enigma": "A filha marcou um encontro num motel pelo aplicativo. Apareceu exatamente quem ela esperava, e a noite terminou em divórcio.",
+    "solucao": "Ela desconfiava que o pai traía a mãe. Criou um perfil falso com fotos de uma modelo, deu match com ele e marcou no motel. Na hora, quem estava esperando na suíte era a mãe dela.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 216,
+    "titulo": "Colchão d'água",
+    "enigma": "Um casal recém-casado matou o vizinho de baixo sem nunca ter falado com ele.",
+    "solucao": "Na primeira noite no apartamento novo, a empolgação foi tanta que o colchão d'água estourou. Centenas de litros encharcaram o forro do prédio velho, que desabou em cima do vizinho dormindo no andar de baixo.",
+    "tags": [
+      "picante",
+      "absurda",
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 217,
+    "titulo": "Câmera da babá",
+    "enigma": "A câmera escondida para vigiar a babá gravou um crime. Não o da babá.",
+    "solucao": "A esposa instalou a câmera sem avisar ninguém. Nas gravações, o marido aparecia transando com a babá na sala e, logo depois, pingando algo no chá que ele levava todas as noites para a esposa. Ele vinha envenenando a mulher aos poucos para ficar com a casa e com a babá.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 218,
+    "titulo": "Playlist romântica",
+    "enigma": "O casal morreu na banheira no meio da noite romântica, e a culpa foi da playlist.",
+    "solucao": "Ele colocou a caixa de som ligada numa extensão na beirada da banheira, com o grave no máximo. A cada batida a caixa vibrava e andava um pouco. No meio da música mais animada, ela caiu na água e eletrocutou os dois.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 219,
+    "titulo": "Bronzeado perfeito",
+    "enigma": "Ele voltou de um congresso de uma semana bronzeado por igual, sem marca nenhuma. A esposa pediu o divórcio.",
+    "solucao": "O congresso era em Curitiba, em pleno inverno. E um bronzeado sem marca de sunga só se consegue passando dias pelado no sol. Ele tinha ido para uma praia de nudismo no Nordeste, com a secretária.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 220,
+    "titulo": "Dança interrompida",
+    "enigma": "No meio de uma dança particular, a stripper parou e mandou o cliente direto para o hospital. Ele está vivo até hoje graças a isso.",
+    "solucao": "Ela era estudante de medicina e pagava a faculdade dançando à noite. Com o cliente sem camisa, viu nas costas dele uma pinta com todos os sinais de melanoma. Ele foi ao médico no dia seguinte e operou a tempo. Só não pôde contar para a esposa quem tinha salvado a vida dele.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 221,
+    "titulo": "Conta da família",
+    "enigma": "O casamento acabou sem que ninguém precisasse dizer uma palavra. Bastou um e-mail automático.",
+    "solucao": "O marido usava a conta compartilhada da família no aplicativo de transporte. Cada corrida mandava recibo para o e-mail da esposa. Ela recebeu, numa terça às 14h, um recibo com destino 'Motel Paraíso, suíte com hidro', e outro, duas horas depois, saindo de lá com duas paradas.",
+    "tags": [
+      "picante"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 222,
+    "titulo": "Um ano de cama",
+    "enigma": "Ela passou um ano dormindo com o homem que matou a irmã dela. Valeu cada noite.",
+    "solucao": "A polícia nunca conseguiu provar o crime. Ela mudou o visual, se aproximou dele, virou amante e conquistou a confiança dele. Numa madrugada, bêbado e satisfeito, ele se gabou na cama de ter matado 'uma vagabunda' anos antes. O gravador estava embaixo do colchão. Ele pegou trinta anos.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 223,
+    "titulo": "Raio-X",
+    "enigma": "Ele perdeu o voo mais importante da carreira por causa de uma chave que ficou em casa.",
+    "solucao": "A esposa tinha trancado nele um cinto de castidade de metal, uma brincadeira do casal para a semana da viagem, e ficado com a chave. O detector do aeroporto apitou, ele se recusou a explicar, foi levado para revista íntima e ficou duas horas numa salinha com a polícia federal. Perdeu o voo e a reunião.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 224,
+    "titulo": "Tamanho errado",
+    "enigma": "Ele deu uma lingerie de presente para a esposa. Ela abriu, sorriu e ligou para o advogado.",
+    "solucao": "A lingerie era dois números menor que o dela, e na sacola estava o recibo de uma compra igual, em outra cor, feita no mesmo dia. Ele tinha comprado duas, uma para cada, e trocado as sacolas. Ela sorriu porque finalmente tinha a prova que faltava.",
+    "tags": [
+      "picante"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 225,
+    "titulo": "Saco de dormir",
+    "enigma": "Dois alpinistas foram encontrados congelados, nus, dentro do mesmo saco de dormir. O terceiro membro da expedição voltou sozinho, sem um arranhão.",
+    "solucao": "O terceiro era marido da alpinista e sabia que ela tinha um caso com o colega. Na tempestade, disse que ia buscar ajuda e levou o fogareiro, o combustível e o rádio. Os dois tiraram a roupa e se abraçaram no mesmo saco, porque o contato pele com pele é a última técnica contra hipotermia. Não bastou.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 3,
+    "classificacao": 18
+  },
+  {
+    "id": 301,
+    "titulo": "Ao vivo e imóvel",
+    "enigma": "Uma influencer morreu durante uma live de três horas. Os seguidores mandaram corações até o fim.",
+    "solucao": "Ela tinha feito tanto botox que o rosto praticamente não mexia mais. No começo da live, teve um AVC e ficou paralisada sentada em frente à câmera, com a mesma cara de sempre. Os seguidores acharam que era uma pausa dramática e continuaram comentando até a bateria do celular acabar.",
+    "tags": [
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 12
+  },
+  {
+    "id": 302,
+    "titulo": "Testemunha de penas",
+    "enigma": "A única testemunha do crime foi o papagaio. Graças a ele, o homem errado foi para a cadeia.",
+    "solucao": "Ela envenenou o marido. O papagaio da casa vivia gritando 'Para, Roberto, você vai me matar!', frase que aprendeu ouvindo as tardes dela com o amante, Roberto. A polícia ouviu a ave, descobriu quem era Roberto e o prendeu. Ela chorou no julgamento, de alívio.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 303,
+    "titulo": "Mãos limpas",
+    "enigma": "Ele nunca cometeu crime nenhum na vida, mas as digitais dele estavam em sete cenas de assassinato.",
+    "solucao": "Ele tinha recebido um transplante das duas mãos. O doador era um assassino em série nunca identificado, que morreu num acidente de moto. Anos depois, fichado por uma briga de trânsito, o receptor teve as digitais comparadas e bateram com os sete crimes.",
+    "tags": [
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 3,
+    "classificacao": 16
+  },
+  {
+    "id": 304,
+    "titulo": "Tudo natural",
+    "enigma": "O corpo carbonizado foi identificado por um número de série. Foi assim que a viúva descobriu a maior mentira do casamento.",
+    "solucao": "Nada no corpo era reconhecível, exceto um implante peniano inflável, que vem com número de série registrado no nome do paciente. A viúva nem sabia que ele tinha aquilo. Ele passou 20 anos se gabando de ser 'tudo natural'.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 305,
+    "titulo": "Plantão de sábado",
+    "enigma": "A cirurgiã salvou a vida de um desconhecido e pediu o divórcio na mesma noite.",
+    "solucao": "O paciente chegou ao pronto-socorro com um objeto preso onde não devia. Quando ela retirou, reconheceu o próprio vibrador, com o nome dela gravado, presente de aniversário que tinha sumido de casa. O paciente era o 'melhor amigo' do marido, que passava os fins de semana lá enquanto ela dava plantão.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 306,
+    "titulo": "Lugar reservado",
+    "enigma": "Ele morreu exatamente no lugar onde seria enterrado, vinte anos antes do previsto.",
+    "solucao": "Pão-duro, ele comprou o jazigo e a lápide de granito em vida, numa promoção. Todo domingo ia ao cemitério admirar o investimento. A lápide, mal fixada, tombou sobre ele num dia de chuva. Pelo menos a família economizou com o transporte.",
+    "tags": [
+      "absurda"
+    ],
+    "dificuldade": 1,
+    "classificacao": 12
+  },
+  {
+    "id": 307,
+    "titulo": "Velório animado",
+    "enigma": "O velório mais triste da cidade virou uma crise de riso coletiva e terminou com mais um morto.",
+    "solucao": "A neta levou ao velório uma travessa de brownies que achou na geladeira. Eram os brownies 'especiais' do irmão dela. Os presentes começaram a rir do caixão sem parar. A viúva, de 84 anos e hipertensa, comeu quatro, riu até a pressão explodir e foi enterrada na semana seguinte, no mesmo jazigo.",
+    "tags": [
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 16
+  },
+  {
+    "id": 308,
+    "titulo": "Match",
+    "enigma": "Três anos depois do sumiço do marido, ela deu match com ele num aplicativo de namoro. Naquela mesma noite, foi presa num terreno baldio segurando uma pá.",
+    "solucao": "O detetive do caso tinha certeza de que ela o matou, mas nunca achou o corpo. Criou um perfil falso com fotos do marido e fez com que aparecesse para ela. Em pânico, achando que ele tinha sobrevivido, ela foi conferir se ele ainda estava na cova. A polícia só precisou segui-la.",
+    "tags": [
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 16
+  },
+  {
+    "id": 309,
+    "titulo": "Apagão",
+    "enigma": "Um apagão de dois dias na cidade revelou um crime de quatro anos.",
+    "solucao": "Quando o marido morreu de causas naturais, ela o guardou no freezer horizontal da lavanderia para continuar sacando a aposentadoria dele. Funcionou por quatro anos. Com o apagão, o freezer descongelou e o cheiro chegou ao apartamento do síndico.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 1,
+    "classificacao": 16
+  },
+  {
+    "id": 310,
+    "titulo": "Bolo surpresa",
+    "enigma": "Na despedida de solteiro, todos cantaram e bateram palmas por meia hora para um bolo gigante.",
+    "solucao": "A dançarina contratada entrou na caixa de papelão do bolo gigante horas antes da festa. A caixa foi lacrada com fita e passou a tarde numa van fechada, no sol. Quando chegou ao salão, ela já tinha sufocado. Os amigos do noivo acharam que ela estava fazendo charme para sair.",
+    "tags": [
+      "picante",
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 311,
+    "titulo": "Passeio romântico",
+    "enigma": "Ele morreu afogado abraçado à namorada. Ela boiou tranquila até a margem.",
+    "solucao": "A namorada era uma boneca inflável. Por vergonha, ele só saía com ela de caiaque à noite. O caiaque virou e ele, que não sabia nadar, se agarrou nela, mas o relógio dele furou o plástico e ela não aguentou o peso. Ele afundou. Ela, mais leve, foi achada de manhã por pescadores.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 312,
+    "titulo": "Viralizou",
+    "enigma": "O vídeo dele bateu 40 milhões de visualizações. Ele não viu nenhuma.",
+    "solucao": "Ele era youtuber de pegadinhas e entrou de máscara, com uma arma de brinquedo, gritando 'isso é um assalto!' numa loja do interior. Não tinha pesquisado o lugar: era uma loja de armas, e o dono reagiu. O cinegrafista continuou gravando e postou, como ele sempre pediu.",
+    "tags": [
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 1,
+    "classificacao": 16
+  },
+  {
+    "id": 313,
+    "titulo": "Primeira aula",
+    "enigma": "Na primeira aula de anatomia, uma estudante desmaiou ao ler o próprio nome.",
+    "solucao": "O cadáver doado para a aula tinha o nome dela tatuado logo abaixo do umbigo. Era o ex-namorado, que tinha doado o corpo à ciência. Ela nem sabia que ele tinha morrido, e muito menos que ele nunca tinha apagado a tatuagem.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 314,
+    "titulo": "Cheiro de traição",
+    "enigma": "Depois de 30 anos sem levar uma picada, o apicultor morreu atacado pelas próprias abelhas. Foi assim que a esposa descobriu que era traída.",
+    "solucao": "Ele saiu direto do motel para o apiário, sem tomar banho, ainda com o perfume doce e forte da amante no corpo. As abelhas reagiram ao cheiro e atacaram. O legista comentou sobre o perfume, e a esposa não usava perfume nenhum: era alérgica.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 315,
+    "titulo": "Herança queimada",
+    "enigma": "Com pressa de receber a herança, a família incinerou a fortuna.",
+    "solucao": "O avô tinha um testamento antigo no cartório deixando tudo para a cuidadora. Pouco antes de morrer, fez um novo, deixando tudo para a família, e tatuou nas costas, porque não confiava em papel. A família pediu a cremação mais rápida e barata, sem ver o corpo. Só souberam quando o tatuador ligou para dar os pêsames.",
+    "tags": [
+      "absurda"
+    ],
+    "dificuldade": 3,
+    "classificacao": 12
+  },
+  {
+    "id": 316,
+    "titulo": "Esconderijo perfeito",
+    "enigma": "Ela escondeu o amante no lugar mais seguro da casa. Foi isso que o matou.",
+    "solucao": "Quando ouviu o marido chegando, ela trancou o amante na adega blindada, que só abre por fora, com senha. O marido entrou com passagens surpresa para Paris e a levou direto para o aeroporto. Ela não teve coragem de voltar nem de contar. A viagem durou duas semanas.",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 317,
+    "titulo": "Peso ideal",
+    "enigma": "A corda do bungee jump era nova, foi bem presa e não arrebentou. Ele morreu por vaidade.",
+    "solucao": "O comprimento da corda é calculado pelo peso informado na ficha. Ele escreveu 20 quilos a menos do que pesava, porque a namorada estava olhando. A corda esticou muito mais do que o previsto e ele chegou ao chão antes de ela puxá-lo de volta.",
+    "tags": [
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 12
+  },
+  {
+    "id": 318,
+    "titulo": "Cocoricó",
+    "enigma": "Um homem passou três dias ciscando e cacarejando, e nenhum médico conseguia fazer ele parar.",
+    "solucao": "Ele subiu ao palco como voluntário num show de hipnose e foi convencido de que era uma galinha. Antes de dizer a palavra para despertá-lo, o hipnotizador enfartou e morreu no palco. Ele cacarejou até no velório do hipnotizador.",
+    "tags": [
+      "absurda"
+    ],
+    "dificuldade": 1,
+    "classificacao": 0
+  },
+  {
+    "id": 319,
+    "titulo": "Entrega expressa",
+    "enigma": "Ela chegou ao endereço do namorado dentro do prazo. Ele recusou a entrega.",
+    "solucao": "Para fazer surpresa no aniversário dele, ela se despachou numa caixa grande, com furos para respirar. Quando o entregador tocou a campainha, o namorado estava com outra e não quis abrir. O pacote voltou para o depósito da transportadora, que ficou fechado no feriado de quatro dias.",
+    "tags": [
+      "picante",
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 320,
+    "titulo": "Inquilino do forro",
+    "enigma": "O casal comprou a casa pela metade do preço porque era assombrada. O fantasma estava lá antes deles, e morreu depois.",
+    "solucao": "O antigo dono perdeu a casa num leilão por dívidas, mas nunca saiu: passou a morar escondido no forro, descendo de madrugada para comer. Os barulhos espantavam compradores e derrubaram o preço. Num verão, morreu de calor lá em cima, e os novos donos chamaram um padre por causa do cheiro antes de chamar a polícia.",
+    "tags": [
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 16
+  },
+  {
+    "id": 321,
+    "titulo": "Toque personalizado",
+    "enigma": "No meio do enterro, o caixão começou a gemer.",
+    "solucao": "Ele pediu para ser enterrado com o celular. O toque que ele usava para as ligações da amante era uma gravação de gemidos dela. A amante, que não sabia da morte, ligou bem na hora em que o padre pedia um minuto de silêncio.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 322,
+    "titulo": "Vídeo de homenagem",
+    "enigma": "No casamento, a faca do bolo cortou primeiro o padrinho.",
+    "solucao": "O padrinho emprestou o celular ao DJ para passar o vídeo de homenagem aos noivos. O DJ abriu o arquivo errado: um vídeo íntimo da noiva com o próprio padrinho, gravado na semana anterior. Foi o pai da noiva quem pegou a faca.",
+    "tags": [
+      "picante",
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 323,
+    "titulo": "Pedido cancelado",
+    "enigma": "Um pet shop chamou a polícia porque uma cliente não fez uma encomenda.",
+    "solucao": "A velhinha morava sozinha com 14 gatos e pedia ração toda segunda-feira havia dez anos, sem falhar uma vez. Depois de três semanas sem pedido, o dono do pet shop estranhou e chamou a polícia. Ela tinha morrido havia um mês. Os gatos não estavam passando fome.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 12
+  },
+  {
+    "id": 324,
+    "titulo": "Confissão",
+    "enigma": "Depois de ouvir uma confissão, o padre saiu correndo da igreja e morreu atropelado.",
+    "solucao": "O fiel contou que descobriu que a esposa tinha um amante e que naquela noite ia esperar o desgraçado com uma arma. Descreveu o amante com detalhes: a batina, o carro, o horário. O padre fugiu pela porta lateral, direto para a avenida.",
+    "tags": [
+      "picante",
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 325,
+    "titulo": "Tempero da casa",
+    "enigma": "O tempero especial do churrasco de domingo fez o maior sucesso. Era o avô.",
+    "solucao": "As cinzas do avô chegaram do exterior pelo correio, num pote sem etiqueta, enquanto a família estava viajando. O tio que cuidava da casa achou que era o tempero defumado que o primo prometeu mandar e caprichou na picanha. Todo mundo repetiu. A carta explicando o conteúdo chegou na segunda-feira.",
+    "tags": [
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 1,
+    "classificacao": 16
+  },
+  {
+    "id": 401,
+    "titulo": "Sorriso que brilha",
+    "enigma": "As operárias mais vaidosas da fábrica tinham os sorrisos mais bonitos da cidade. Dez anos depois, os dentes delas caíam sozinhos, junto com pedaços do maxilar.",
+    "solucao": "Elas pintavam ponteiros de relógio com tinta de rádio e afinavam o pincel nos lábios, como o chefe ensinou. As mais vaidosas pintavam também os dentes e as unhas para brilhar no escuro nos encontros com os namorados. O rádio se acumulou nos ossos e foi apodrecendo a mandíbula por dentro. Caso real dos anos 1920, nos Estados Unidos.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 12
+  },
+  {
+    "id": 402,
+    "titulo": "Pergunta de calouro",
+    "enigma": "O homem que escapava de correntes, caixões e tanques d'água morreu por causa da curiosidade de um universitário.",
+    "solucao": "O estudante perguntou se era verdade que ele aguentava qualquer soco na barriga e bateu antes que ele contraísse o abdômen. O apêndice dele já estava inflamado e se rompeu. O ilusionista continuou fazendo shows com dor por dias e morreu de peritonite. Inspirado na morte de Houdini.",
+    "tags": [
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 12
+  },
+  {
+    "id": 403,
+    "titulo": "Bons modos",
+    "enigma": "O astrônomo mais famoso da Europa morreu por educação.",
+    "solucao": "Num banquete com nobres, ele bebeu muito, mas levantar da mesa antes do anfitrião era falta grave de etiqueta. Segurou o xixi por horas, a bexiga se lesionou e ele não conseguiu mais urinar direito. Morreu onze dias depois. É a versão clássica da morte de Tycho Brahe.",
+    "tags": [
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 0
+  },
+  {
+    "id": 404,
+    "titulo": "Drink de fumaça",
+    "enigma": "O drink mais bonito da festa de aniversário abriu um buraco no estômago da aniversariante.",
+    "solucao": "O bartender serviu um coquetel com nitrogênio líquido, que solta aquela fumaça branca. Ela bebeu antes de o nitrogênio evaporar. Dentro do estômago ele virou gás de uma vez, expandiu centenas de vezes e rasgou a parede do órgão. Ela sobreviveu, mas sem o estômago.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 12
+  },
+  {
+    "id": 405,
+    "titulo": "Cápsula do tempo",
+    "enigma": "A escola abriu a cápsula do tempo enterrada 25 anos antes. No mesmo dia, o diretor foi preso.",
+    "solucao": "Uma das cartas, escrita por uma aluna, dizia: 'Se a professora Marta sumir, foi o zelador. Eu vi ele enterrando uma mala atrás da quadra'. A professora tinha desaparecido semanas depois de a cápsula ser fechada, e ninguém nunca leu a carta. O zelador tinha feito faculdade e virado diretor da mesma escola.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 16
+  },
+  {
+    "id": 406,
+    "titulo": "Ar limpo",
+    "enigma": "Um técnico entrou na sala para socorrer a colega desmaiada e caiu ao lado dela. O terceiro também. O quarto entrou prendendo a respiração e saiu vivo.",
+    "solucao": "Um tanque de nitrogênio vazou dentro do laboratório e expulsou o oxigênio da sala. O nitrogênio não tem cheiro e não dá sensação de sufocamento, porque o corpo só sente falta de ar quando sobra gás carbônico. Poucos respiros e a pessoa apaga sem perceber. Por isso cada um que entrava caía.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 12
+  },
+  {
+    "id": 407,
+    "titulo": "Sete dias",
+    "enigma": "Ela recebeu uma fita com o recado 'você morre em sete dias'. Morreu no sétimo, e ninguém encostou nela.",
+    "solucao": "O marido sabia que ela tinha um problema grave no coração e queria a herança. Durante a semana ele simulou coisas do filme: ligações mudas, pegadas molhadas, a TV ligando sozinha. Na sétima noite apareceu no corredor de cabelo comprido e camisola branca, andando torto. Ela teve um infarto fulminante.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 16
+  },
+  {
+    "id": 408,
+    "titulo": "Reflexo orbital",
+    "enigma": "Três dias depois de voltar da estação espacial, o astronauta matou o irmão com uma caixa de ferramentas, sem nenhuma intenção.",
+    "solucao": "Os dois consertavam o telhado da casa da mãe. O irmão pediu a caixa de ferramentas lá de baixo da escada. Depois de seis meses em gravidade zero, o astronauta, por puro reflexo, simplesmente soltou a caixa no ar esperando que ela flutuasse até o irmão. Ela caiu na cabeça dele.",
+    "tags": [
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 12
+  },
+  {
+    "id": 409,
+    "titulo": "Chá das cinco",
+    "enigma": "Ele tomou um chá no bar de um hotel de luxo em Londres e levou três semanas para morrer. Os médicos só descobriram o veneno quando já era tarde.",
+    "solucao": "O chá tinha polônio-210, um material radioativo que quase não emite radiação detectável pelos aparelhos comuns, porque só solta partículas alfa. Os sintomas pareciam de uma intoxicação qualquer, depois de leucemia. Ele era um ex-espião que tinha traído o próprio governo. Caso real, de 2006.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 12
+  },
+  {
+    "id": 410,
+    "titulo": "Crime prescrito",
+    "enigma": "A polícia abriu um inquérito de homicídio por um corpo encontrado com a corda ainda no pescoço. O caso foi arquivado porque o assassino tinha morrido havia dois mil anos.",
+    "solucao": "Trabalhadores cortando turfa num pântano acharam um corpo tão conservado que parecia ter morrido semana passada, com pele, barba e expressão no rosto. O ácido e a falta de oxigênio do pântano mumificaram o homem, um sacrifício humano da Idade do Ferro. Aconteceu de verdade na Dinamarca.",
+    "tags": [
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 12
+  },
+  {
+    "id": 411,
+    "titulo": "Fornecedores",
+    "enigma": "Dois homens ficaram ricos vendendo cadáveres para a faculdade de medicina sem nunca ter aberto uma cova.",
+    "solucao": "Ladrões de túmulos vendiam corpos desenterrados, mas os dois descobriram que corpo fresco valia mais. Embebedavam hóspedes da pensão onde moravam e os sufocavam, sem deixar marcas. O professor de anatomia pagava sem perguntar. Caso real de Edimburgo, em 1828.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 1,
+    "classificacao": 16
+  },
+  {
+    "id": 412,
+    "titulo": "Herdeiro póstumo",
+    "enigma": "Ela teve um filho do marido dois anos depois do enterro dele. Quem entrou com o processo contra ela foi a viúva.",
+    "solucao": "Ela não era a esposa, era a amante, e trabalhava na clínica de fertilidade onde o casal tinha congelado sêmen. Depois da morte dele, ela usou uma das amostras em si mesma. O filho entrou na herança com o exame de DNA na mão.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 413,
+    "titulo": "Profecia de papel",
+    "enigma": "Um escritor descreveu a morte de Richard Parker 46 anos antes de ela acontecer.",
+    "solucao": "Em 1838, Edgar Allan Poe escreveu um romance em que náufragos famintos tiram a sorte e comem um marinheiro chamado Richard Parker. Em 1884, sobreviventes do naufrágio de um iate mataram e comeram o grumete do barco. O nome do garoto era Richard Parker. Coincidência real.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 3,
+    "classificacao": 16
+  },
+  {
+    "id": 414,
+    "titulo": "Prêmio da rádio",
+    "enigma": "Ela ganhou o segundo lugar no concurso e morreu em casa algumas horas depois, sem ninguém por perto.",
+    "solucao": "O concurso de uma rádio premiava quem bebesse mais água sem ir ao banheiro. Ela tomou litros em poucas horas. O excesso de água diluiu o sódio do sangue e o cérebro inchou. Ela foi para casa com dor de cabeça e não acordou mais. Já aconteceu de verdade.",
+    "tags": [
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 1,
+    "classificacao": 12
+  },
+  {
+    "id": 415,
+    "titulo": "Anel de noivado",
+    "enigma": "Um ladrão de túmulos morreu de susto e salvou uma vida na mesma noite.",
+    "solucao": "A mulher tinha sido enterrada com um anel caro, mas não estava morta, só em estado cataléptico. O ladrão abriu o caixão e, sem conseguir tirar o anel, começou a cortar o dedo. A dor e o sangramento a acordaram. Ela sentou no caixão e o ladrão teve um ataque cardíaco ali mesmo.",
+    "tags": [
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 16
+  },
+  {
+    "id": 416,
+    "titulo": "Sem dor",
+    "enigma": "Um adolescente ganhava a vida enfiando facas no próprio braço e andando sobre brasas na rua. Morreu ao pular de um telhado para impressionar os amigos.",
+    "solucao": "Ele tinha uma condição genética rara que o impedia de sentir dor. Os ferimentos dos shows eram de verdade, ele só não sentia. Quando pulou do telhado, levantou rindo e foi para casa, sem perceber que tinha uma lesão grave na cabeça. Morreu no dia seguinte. Inspirado num caso real estudado por geneticistas.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 12
+  },
+  {
+    "id": 417,
+    "titulo": "Vila dormindo",
+    "enigma": "Todos os moradores de uma aldeia morreram na mesma noite, junto com o gado e os pássaros. Nenhuma casa foi tocada.",
+    "solucao": "O lago vulcânico ao lado da aldeia acumulava gás carbônico no fundo havia séculos. Numa noite ele 'arrotou' de uma vez uma nuvem enorme de CO2, que é mais pesado que o ar e escorreu pelo vale, sufocando todos enquanto dormiam. Aconteceu no lago Nyos, em Camarões, em 1986.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 3,
+    "classificacao": 12
+  },
+  {
+    "id": 418,
+    "titulo": "Sala do ímã",
+    "enigma": "O amante da técnica de radiologia morreu esmagado por um cilindro de oxigênio que ninguém jogou nele.",
+    "solucao": "Os dois se encontravam à noite na sala de ressonância magnética, achando que a máquina ficava desligada. O ímã nunca desliga. O marido dela, maqueiro do hospital, desconfiou e entrou de surpresa empurrando um cilindro de oxigênio de metal. O ímã arrancou o cilindro das mãos dele e o atirou contra o amante deitado na maca.",
+    "tags": [
+      "picante",
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 3,
+    "classificacao": 18
+  },
+  {
+    "id": 419,
+    "titulo": "Ataque jurássico",
+    "enigma": "Um paleontólogo morreu atacado por um tiranossauro de 66 milhões de anos.",
+    "solucao": "Na festa de inauguração do museu, bêbado, ele subiu no esqueleto montado do tiranossauro e se pendurou na mandíbula para uma foto. A estrutura cedeu e o crânio de várias centenas de quilos caiu em cima dele.",
+    "tags": [
+      "absurda"
+    ],
+    "dificuldade": 1,
+    "classificacao": 0
+  },
+  {
+    "id": 420,
+    "titulo": "Parto milagroso",
+    "enigma": "Os médicos do rei examinaram a mulher e atestaram que ela tinha dado à luz dezessete coelhos.",
+    "solucao": "Era uma farsa. A camponesa, com ajuda de cúmplices, introduzia pedaços de coelhos mortos na vagina e 'paria' na frente dos médicos, que queriam fama e acreditaram. Só confessou quando ameaçaram operá-la. Caso real da Inglaterra, em 1726.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 421,
+    "titulo": "Corpos ocos",
+    "enigma": "Os corpos mais bem conservados da cidade não tinham nada dentro.",
+    "solucao": "Em Pompeia, as pessoas foram soterradas por cinzas do vulcão. Os corpos se decompuseram, mas a cinza endurecida guardou o molde deles, como fôrmas vazias. Os arqueólogos encheram os buracos com gesso e tiraram estátuas perfeitas das vítimas, com a expressão do último segundo.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 3,
+    "classificacao": 12
+  },
+  {
+    "id": 422,
+    "titulo": "Entrega secreta",
+    "enigma": "Os marinheiros entregaram a carga mais importante da guerra. Por isso mesmo, viraram comida de tubarão.",
+    "solucao": "O navio levou em segredo as peças da bomba atômica de Hiroshima. Na volta, foi afundado por um submarino. Como a missão era sigilosa, ninguém notou o atraso e o resgate só chegou quatro dias depois. Centenas de homens boiando morreram atacados por tubarões. É a história real do USS Indianapolis.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 2,
+    "classificacao": 12
+  },
+  {
+    "id": 423,
+    "titulo": "Mesma maca",
+    "enigma": "O casal saiu do motel de ambulância, os dois deitados na mesma maca.",
+    "solucao": "No meio do sexo, ela teve um espasmo muscular involuntário fortíssimo e eles ficaram literalmente presos um ao outro. Nada que tentaram funcionou. Os socorristas tiveram que levar os dois juntos para o hospital, onde um relaxante muscular resolveu.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 424,
+    "titulo": "Os pássaros",
+    "enigma": "Numa noite de verão, centenas de aves atacaram uma cidade litorânea, batendo em janelas e pessoas. O culpado era o mar.",
+    "solucao": "Uma alga tóxica proliferou na baía e contaminou os peixes. As aves que comeram os peixes ficaram envenenadas por uma neurotoxina, desorientadas e agressivas. O episódio real, na Califórnia em 1961, chamou a atenção de Hitchcock, que estava terminando o roteiro de 'Os Pássaros'.",
+    "tags": [
+      "pesada"
+    ],
+    "dificuldade": 3,
+    "classificacao": 0
+  },
+  {
+    "id": 425,
+    "titulo": "Voo de fé",
+    "enigma": "O padre decolou de uma praça para bater um recorde e só foi encontrado meses depois, no mar.",
+    "solucao": "Ele levantou voo pendurado em mil balões de festa cheios de hélio, para arrecadar dinheiro. O vento mudou e o levou para o oceano. Ele tinha GPS, mas não sabia usar direito, e os balões foram estourando. Partes do corpo foram achadas meses depois. Caso real, no Paraná, em 2008.",
+    "tags": [
+      "pesada",
+      "absurda"
+    ],
+    "dificuldade": 1,
+    "classificacao": 12
+  },
+  {
+    "id": 501,
+    "titulo": "Áudio de quatro minutos",
+    "enigma": "Ela mandou um áudio de quatro minutos e passou uma semana sem sair de casa.",
+    "solucao": "O áudio era para a melhor amiga, contando com todos os detalhes a noite desastrosa com o novo ficante. Ela mandou no grupo da família. O primeiro a responder foi o avô, com um 'kkkkk' e uma dica.",
+    "tags": [
+      "picante",
+      "vergonhosa"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 502,
+    "titulo": "Clube das alturas",
+    "enigma": "Um casal desembarcou do avião aplaudido de pé por todos os passageiros. Os dois nunca mais voaram.",
+    "solucao": "No meio da madrugada, os dois se trancaram juntos no banheiro do avião para 'entrar para o clube'. Uma turbulência forte destravou a porta, que se abriu de vez para o corredor bem quando as luzes da cabine acenderam para o serviço de café. O avião inteiro viu, e os aplausos vieram na hora do pouso.",
+    "tags": [
+      "picante",
+      "vergonhosa"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 503,
+    "titulo": "Efeito colateral",
+    "enigma": "Ela foi ao dentista arrancar um dente e saiu do consultório solteira.",
+    "solucao": "Era a extração do siso, com sedação. O namorado gravava o vídeo dela grogue para rir depois, como fazem na internet. Ainda chapada, ela passou dez minutos chamando pelo personal trainer e contando, com detalhes, o que os dois faziam depois do treino.",
+    "tags": [
+      "picante",
+      "vergonhosa",
+      "absurda"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 504,
+    "titulo": "Foto de chegada",
+    "enigma": "Ele ganhou a maratona da cidade e saiu na capa do jornal. Na mesma semana, perdeu o emprego e a esposa.",
+    "solucao": "Ele tinha entregado um atestado dizendo que estava de cama com lombalgia para faltar ao trabalho naquele fim de semana. E logo atrás dele na foto, na linha de chegada, aparecia uma mulher segurando um cartaz: 'VAI, MEU GOSTOSO!'. Não era a esposa.",
+    "tags": [
+      "picante",
+      "vergonhosa"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 505,
+    "titulo": "Testemunha ocular",
+    "enigma": "A dona da casa reconheceu o ladrão mascarado na hora, mas não teve coragem de contar à polícia como.",
+    "solucao": "Durante a fuga, o cachorro da casa mordeu a calça do ladrão e arrancou um pedaço, deixando uma nádega de fora. Nela havia uma tatuagem de coração com as iniciais dela, que ela conhecia muito bem: era do amante, que sabia onde o marido guardava o dinheiro. Ela não podia explicar ao marido, ali do lado, de onde conhecia aquela bunda.",
+    "tags": [
+      "picante",
+      "vergonhosa",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 506,
+    "titulo": "Monólogo",
+    "enigma": "Na cena mais triste da estreia, a plateia inteira caiu na gargalhada. O ator culpado nem estava no palco.",
+    "solucao": "O ator tinha saído de cena e ido ao banheiro dos bastidores esquecendo de desligar o microfone de lapela. Enquanto a atriz chorava a morte do filho no palco, as caixas de som transmitiam em alto e bom som o que estava acontecendo no banheiro, gemidos e descarga incluídos.",
+    "tags": [
+      "absurda",
+      "vergonhosa"
+    ],
+    "dificuldade": 1,
+    "classificacao": 16
+  },
+  {
+    "id": 507,
+    "titulo": "Achado aliviado",
+    "enigma": "Ela encontrou um brinco no banco de trás do carro do marido e respirou aliviada.",
+    "solucao": "O brinco era dela. Ela tinha pegado o carro do marido emprestado na semana anterior para se encontrar com o amante, e o brinco caiu no banco de trás no meio da empolgação. O alívio foi achar antes do marido.",
+    "tags": [
+      "picante"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 508,
+    "titulo": "Nossa música",
+    "enigma": "No aniversário de casamento, ele pediu para a caixinha de som tocar 'a nossa música'. A esposa pediu o divórcio.",
+    "solucao": "O assistente de voz tocou a playlist que ele mesmo tinha batizado de 'Nossa Música', a mais tocada da casa. Só que a esposa nunca tinha ouvido aquelas músicas: ele criou a playlist para os fins de semana em que ela viajava a trabalho e a amante dormia lá. Ainda veio o aviso: 'Tocando novamente sua lista favorita de sábado à noite'.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 509,
+    "titulo": "Bom garoto",
+    "enigma": "No almoço de noivado, o cachorro do noivo largou uma calcinha no meio da mesa. Quem pediu desculpas foi a mãe da noiva.",
+    "solucao": "O cachorro morava com o noivo e vivia escondendo roupas na caminha. A calcinha era da sogra, que vinha 'ajudar a organizar o apartamento' do futuro genro toda quinta-feira. Ela reconheceu a peça na hora e, em pânico, foi a única a se manifestar.",
+    "tags": [
+      "picante",
+      "vergonhosa"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 510,
+    "titulo": "Peça de museu",
+    "enigma": "O controle remoto da TV de um homem está exposto até hoje numa vitrine do hospital, e ele nunca foi lá ver.",
+    "solucao": "Ele chegou ao pronto-socorro de madrugada, andando de lado, jurando que tinha 'escorregado no banho e caído sentado' em cima do controle. Os médicos retiraram o objeto e, como é tradição em alguns hospitais, ele entrou na vitrine de 'objetos estranhos removidos' dos residentes, com etiqueta e data.",
+    "tags": [
+      "picante",
+      "absurda",
+      "vergonhosa"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 511,
+    "titulo": "Tela compartilhada",
+    "enigma": "Ele perdeu a promoção por causa de um papel de parede.",
+    "solucao": "Na apresentação para a diretoria, ele compartilhou a tela inteira em vez de só a janela dos slides. O fundo da área de trabalho era uma foto de biquíni da esposa do diretor, com quem ele tinha um caso. O diretor reconheceu o biquíni: tinha dado de presente.",
+    "tags": [
+      "picante",
+      "vergonhosa"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 512,
+    "titulo": "Bicho na piscina",
+    "enigma": "No primeiro encontro, ela gritou que havia um bicho morto boiando na piscina. Ele nunca mais tirou o boné.",
+    "solucao": "Ele usava peruca desde os 25 anos e quis impressionar mergulhando de cabeça. A peruca soltou e subiu boiando, peluda e escura, enquanto ele continuava embaixo d'água. Quando voltou à superfície, ela estava gritando e o salva-vidas já tinha pescado 'o bicho' com a peneira.",
+    "tags": [
+      "absurda",
+      "vergonhosa"
+    ],
+    "dificuldade": 1,
+    "classificacao": 0
+  },
+  {
+    "id": 513,
+    "titulo": "Ouvido de mãe",
+    "enigma": "A sogra chegou para passar um mês e foi embora na primeira noite, sem que ninguém tivesse dito uma palavra a ela.",
+    "solucao": "O casal deixou a babá eletrônica do bebê ligada no próprio quarto, e o receptor ficou no quarto de hóspedes, onde a sogra dormia. Ela ouviu primeiro os dois reclamando dela ('aguentar a bruxa por um mês'), e depois a reconciliação dos dois, em volume máximo, até as duas da manhã.",
+    "tags": [
+      "picante",
+      "absurda",
+      "vergonhosa"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 514,
+    "titulo": "Corrida noturna",
+    "enigma": "Ele chamou um carro de aplicativo às três da manhã. A motorista foi muito educada, e mesmo assim foi a pior corrida da vida dele.",
+    "solucao": "Ele estava saindo da casa da amante, tendo dito à esposa que viajava a trabalho. A motorista era a esposa, que fazia corridas escondida de madrugada para pagar uma dívida de cartão que ele não sabia existir. Os dois passaram o trajeto inteiro em silêncio, cada um com seu segredo exposto.",
+    "tags": [
+      "picante",
+      "absurda"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 515,
+    "titulo": "Exame de rotina",
+    "enigma": "Ele conheceu o sogro numa posição que nenhum genro gostaria.",
+    "solucao": "Ia jantar à noite na casa da namorada nova para conhecer a família. De manhã, fez o exame de próstata que vinha adiando. O urologista era o pai dela, que à noite abriu a porta, olhou para ele e disse: 'Nós já nos conhecemos. Bem até demais'.",
+    "tags": [
+      "absurda",
+      "vergonhosa"
+    ],
+    "dificuldade": 1,
+    "classificacao": 12
+  },
+  {
+    "id": 516,
+    "titulo": "Hóspede sonâmbulo",
+    "enigma": "No café da manhã da convenção da empresa, o funcionário mais discreto virou o assunto do ano sem dizer uma palavra.",
+    "solucao": "Ele era sonâmbulo e dormia pelado. De madrugada, saiu do quarto do hotel dormindo, a porta bateu atrás dele, ele pegou o elevador e só acordou no saguão, no meio do café da manhã da convenção, com o presidente da empresa servindo o suco.",
+    "tags": [
+      "absurda",
+      "vergonhosa"
+    ],
+    "dificuldade": 1,
+    "classificacao": 12
+  },
+  {
+    "id": 517,
+    "titulo": "Sorriso emprestado",
+    "enigma": "No baile da terceira idade, ela beijou o viúvo mais disputado do salão e foi ela quem precisou devolver algo a ele.",
+    "solucao": "O beijo foi tão empolgado que a dentadura dele, mal colada, ficou presa na boca dela. Ela teve que tirar a dentadura e devolver na frente de todo mundo, enquanto ele, de boca murcha, tentava manter a pose de galã.",
+    "tags": [
+      "absurda",
+      "vergonhosa"
+    ],
+    "dificuldade": 1,
+    "classificacao": 0
+  },
+  {
+    "id": 518,
+    "titulo": "Ronco de vizinho",
+    "enigma": "Foi o ronco do marido que denunciou o amante da esposa.",
+    "solucao": "A vizinha de parede reclamou com o marido no elevador: 'O senhor ronca alto demais, sábado não preguei o olho'. Só que no sábado ele estava viajando a trabalho. Alguém tinha dormido na cama dele, e roncava bem mais que ele.",
+    "tags": [
+      "picante"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  },
+  {
+    "id": 519,
+    "titulo": "Traje a rigor",
+    "enigma": "Ele tocou a campainha da casa do chefe vestido de Tarzan, de tanga, e foi recebido por uma sala cheia de gente chorando.",
+    "solucao": "O chefe tinha convidado a equipe para uma festa à fantasia no sábado. Na quinta, o chefe morreu de infarto e o velório foi feito na própria casa, no sábado. Ninguém avisou o funcionário, que estava de férias e sem internet. Ele entrou gritando o grito do Tarzan.",
+    "tags": [
+      "absurda",
+      "vergonhosa"
+    ],
+    "dificuldade": 2,
+    "classificacao": 12
+  },
+  {
+    "id": 520,
+    "titulo": "Reunião de pais",
+    "enigma": "Na reunião de pais, a professora e o pai de um aluno não conseguiam se olhar nos olhos. Nenhum dos dois tinha feito nada de errado.",
+    "solucao": "Nas férias, os dois tinham se cruzado por acaso numa praia de nudismo, cada um com a própria família, e conversado uns bons minutos sem saber quem era quem. Na reunião, se reconheceram na hora, mas não de rosto.",
+    "tags": [
+      "absurda",
+      "vergonhosa"
+    ],
+    "dificuldade": 2,
+    "classificacao": 16
+  },
+  {
+    "id": 521,
+    "titulo": "Resposta demorada",
+    "enigma": "Ele pediu a namorada em casamento num restaurante e só teve a resposta dois dias depois, no banheiro.",
+    "solucao": "Ele escondeu a aliança dentro do petit gâteau. Ela comeu rápido demais e engoliu o anel sem perceber. Ele passou dois dias esperando, junto com ela, o anel 'voltar', e ela só aceitou o pedido depois de ver a aliança de novo, devidamente lavada.",
+    "tags": [
+      "absurda",
+      "vergonhosa"
+    ],
+    "dificuldade": 1,
+    "classificacao": 0
+  },
+  {
+    "id": 522,
+    "titulo": "Reencontro familiar",
+    "enigma": "Um alarme de incêndio reuniu uma família inteira, enrolada em lençóis, num estacionamento às duas da manhã.",
+    "solucao": "O alarme disparou num motel e todos os quartos foram evacuados. No estacionamento estavam o pai com a secretária, a mãe com o professor de dança e o filho com a namorada, usando o carro da mãe sem permissão. Ninguém sabia que os outros estavam lá. O incêndio foi falso; o constrangimento, não.",
+    "tags": [
+      "picante",
+      "absurda",
+      "vergonhosa"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 523,
+    "titulo": "Diploma de costas",
+    "enigma": "Na colação de grau, ele foi o único formando a receber o diploma de costas para a plateia.",
+    "solucao": "Por uma aposta com a turma, ele foi para a cerimônia sem nada por baixo da beca. Ao subir a escada do palco, o zíper da frente abriu de cima a baixo. Para não mostrar tudo aos pais e à plateia, ele cruzou o palco de costas, e quem viu tudo foi a mesa de professores e a reitora.",
+    "tags": [
+      "absurda",
+      "vergonhosa"
+    ],
+    "dificuldade": 2,
+    "classificacao": 12
+  },
+  {
+    "id": 524,
+    "titulo": "Amigo secreto",
+    "enigma": "Ela deu o presente de amigo secreto ao chefe e foi transferida para outra filial.",
+    "solucao": "Ela tinha duas sacolas iguais no carro: uma com a caneca do amigo secreto da firma, outra com um vibrador cor-de-rosa para o chá de lingerie da amiga naquela noite. Pegou a errada. O chefe abriu na frente de todo mundo e ainda leu o cartão: 'Para você nunca mais precisar de homem'.",
+    "tags": [
+      "picante",
+      "absurda",
+      "vergonhosa"
+    ],
+    "dificuldade": 1,
+    "classificacao": 18
+  },
+  {
+    "id": 525,
+    "titulo": "Sorria, você está sendo multado",
+    "enigma": "Uma multa por excesso de velocidade chegou pelo correio e acabou com dois casamentos.",
+    "solucao": "O carro era da vizinha, então a multa chegou para o marido dela, com a foto do radar anexada. Na foto, ela dirigia a 110 por hora e, no banco do carona, estava o vizinho do 302, que tinha dito à esposa que estava no futebol. O marido levou a foto pessoalmente à vizinha do 302.",
+    "tags": [
+      "picante"
+    ],
+    "dificuldade": 2,
+    "classificacao": 18
+  }
+]

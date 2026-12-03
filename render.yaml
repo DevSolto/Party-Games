@@ -1,0 +1,19 @@
+# Blueprint do Render: servidor de WebSocket do Sem Noção (o resto do Party Games é estático, na Vercel).
+# No Render: New > Blueprint > escolha este repositório.
+services:
+  - type: web
+    name: party-games-server
+    runtime: node
+    plan: free
+    region: virginia # mais perto do Brasil entre as regiões do Render
+    rootDir: server
+    buildCommand: npm install --omit=dev
+    startCommand: node index.js
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      # Domínio(s) do site na Vercel, separados por vírgula. Ex.: https://party-games.vercel.app
+      - key: ALLOWED_ORIGINS
+        sync: false

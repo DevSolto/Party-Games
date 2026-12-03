@@ -1,0 +1,622 @@
+[
+  {
+    "texto": "Quem é mais provável de dormir no meio do filme que ele mesmo escolheu?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de chegar atrasado no próprio aniversário?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de mandar áudio de 5 minutos pra dizer \"ok\"?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de esquecer o nome de alguém dois segundos depois de ouvir?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de pedir comida e reclamar que pediu demais?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de falar \"tô chegando\" ainda no banho?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de rir da própria piada antes de terminar de contar?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de tropeçar no nada em público?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ter 47 abas abertas no navegador?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de comer o lanche dos outros \"só pra provar\"?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de chorar com propaganda de margarina?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de cantar a música inteira errada com toda a confiança?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de esquecer o celular na geladeira?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de procurar o óculos que está na própria cabeça?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de virar o sabichão do grupo depois de ver um vídeo de 30 segundos?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de dar spoiler sem querer?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de perder o ônibus correndo atrás dele?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de pedir \"só mais cinco minutinhos\" e dormir mais duas horas?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de mandar mensagem no grupo errado?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de comprar algo inútil só porque estava na promoção?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ficar perdido no próprio bairro?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de puxar papo com o cachorro e ignorar o dono?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ler as mensagens e esquecer de responder por uma semana?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de pedir o mesmo prato em todo restaurante?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ficar com sono às nove da noite numa sexta?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de tirar 200 fotos pra postar uma só?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de falar com a planta?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de queimar até miojo?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de rir em momento sério e não conseguir parar?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de errar o nome do garçom e chamar de \"amigão\"?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de levar o guarda-chuva justo no dia que não chove?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de assistir série inteira num fim de semana e dizer que foi \"só um episódio\"?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de acenar de volta pra alguém que estava acenando pra outra pessoa?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de esquecer a senha que acabou de criar?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de virar especialista em vinho depois de uma taça?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de comprar roupa de academia e nunca ir?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de cair no golpe do \"clique aqui e ganhe um prêmio\"?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de discutir com o GPS?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ficar dez minutos escolhendo o que assistir e desistir?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de chamar a professora de \"mãe\"?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de dançar sozinho no supermercado?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de comer sobremesa antes do almoço?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de fingir que entendeu a piada?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ter mais fotos do pet do que da família?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de perder o fone dentro da própria cama?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de esquecer por que entrou no cômodo?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de mandar \"kkkkk\" com cara séria?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ser o último a entender a piada do grupo?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de gritar com o videogame?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de pedir pra dividir a conta e ter pedido a coisa mais cara?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de colocar o despertador e desligar dormindo?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de se perder no shopping e ligar pedindo resgate?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de virar fã de uma novela turca em uma semana?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de levar marmita pra festa?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ter uma playlist só de músicas de abertura de desenho?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de esquecer o aniversário do melhor amigo e postar \"atrasado mas com carinho\"?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de puxar conversa com estranho na fila?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ir no mercado comprar uma coisa e voltar com tudo menos ela?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de rir no velório da formiga?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de achar que é ótimo no karaokê?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de pedir desculpa pra porta depois de esbarrar nela?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de atender o telefone dizendo \"oi, mãe\" pra qualquer pessoa?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ser expulso do grupo da família por mandar meme demais?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de fazer a dancinha do TikTok errada em público?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de se assustar com a própria sombra?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de deixar a planta morrer em uma semana?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de chegar na festa quando todo mundo já está indo embora?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de esquecer que marcou um rolê?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de dormir no ônibus e acordar no ponto final?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de comer pizza com garfo e faca?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de colocar ketchup em tudo?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ficar viciado num joguinho de celular de fazendinha?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ficar rico vendendo brigadeiro?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de mandar bom dia com imagem de flor no grupo?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de virar coach de algo que nunca fez?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de perder uma discussão para uma criança de 6 anos?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de começar dieta toda segunda e terminar na terça?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de comprar uma panela da loja da TV às três da manhã?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de chamar o Uber pro endereço errado?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de dar nome pro carro?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de cair da cadeira rindo?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de esquecer a comida no forno até virar carvão?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ficar amigo do motorista de aplicativo?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de pedir \"só uma batatinha\" e comer metade da porção?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de chorar no final do filme de animação?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de se perder dentro do atacadão?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de usar a mesma roupa três dias seguidos e jurar que é estilo?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de falar alto no telefone no meio do ônibus?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ficar com vergonha alheia de série de comédia?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de cochilar em pé?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de contar a mesma história pela quinta vez?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ter medo de borboleta?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de mandar figurinha em vez de responder a pergunta?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de esquecer o carro no estacionamento e voltar de ônibus?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de comer o bolo direto da forma?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de criar uma conta fake pro pet?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de dizer \"eu avisei\" mesmo sem ter avisado?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de assistir tutorial e ainda assim fazer errado?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ganhar um concurso de cara feia?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ficar preso dentro do banheiro da festa?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ter uma gaveta só de sachês de ketchup e molho?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de virar o tio do pavê antes dos 30?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de comemorar gol do time adversário sem perceber?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de achar que o vidro estava aberto e bater a cara?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de dormir de óculos?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de escovar os dentes com pomada sem querer?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de não saber em que dia da semana está?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ficar com soluço na hora mais importante?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ter conversas longas com a Alexa?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de tirar foto de toda comida antes de comer?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de reclamar do calor no verão e do frio no inverno?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ficar vermelho quando alguém canta parabéns pra ele?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de apertar \"responder a todos\" no e-mail da empresa?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ganhar no bingo e não perceber?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de fazer amizade com a vó de alguém em cinco minutos?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de levar um tombo de chinelo?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de esquecer o próprio CEP?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de pedir comida e já estar com fome de novo na hora que chega?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de gastar o salário todo em lanche?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de virar meme na internet sem querer?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de bater palma quando o avião pousa?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de dizer que vai sair cedo da festa e ser o último a ir embora?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de confundir sal com açúcar no bolo?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de pedir carona e escolher a música do carro?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ser parado no aeroporto por levar um pote de farofa?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de esquecer que está no mudo na chamada de vídeo?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de esquecer que NÃO está no mudo na chamada de vídeo?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de rir de vídeo de gente caindo por meia hora?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de errar o caminho de casa voltando a pé?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de perder o chinelo na praia?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de comprar presente de última hora no posto de gasolina?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de colocar apelido em todo mundo do grupo?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ficar mais animado com o lanche do que com a viagem?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de bocejar contagiando todo mundo?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de sumir da festa e ser encontrado dormindo no sofá?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de tentar abrir a porta de \"puxe\" empurrando?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ficar com o refrão de uma música grudado o dia todo e cantar pra todo mundo?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de levar mais lanche que roupa numa viagem?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de achar dinheiro no bolso da calça e comemorar como se fosse na loteria?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de falar \"ninguém merece\" dez vezes por dia?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ter um ataque de riso na aula?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de esquecer de tirar a etiqueta da roupa nova?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ser enganado por uma pegadinha de 1º de abril em pleno junho?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de chamar o grupo pra um rolê e não aparecer?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de pedir pra tirar foto e sair de olho fechado em todas?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ficar bravo com fome e fofo depois de comer?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ensinar palavrão pro papagaio?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de comer pipoca antes do filme começar e ficar sem nada?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de adotar todos os gatos de rua do bairro?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de achar que sabe cozinhar só porque assistiu MasterChef?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de virar a noite jogando e dizer que dormiu bem?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de cumprimentar com beijo quando a pessoa ia dar a mão?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de cair na piscina de roupa?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de esquecer o fogão ligado e voltar do meio do caminho?",
+    "categoria": "zoeira-leve"
+  },
+  {
+    "texto": "Quem é mais provável de ter a risada mais escandalosa do grupo?",
+    "categoria": "zoeira-leve"
+  }
+]

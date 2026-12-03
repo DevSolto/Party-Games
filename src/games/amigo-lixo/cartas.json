@@ -1,0 +1,6997 @@
+[
+  {
+    "id": 1,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de morrer primeiro num filme de terror?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 2,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de se perder dentro de um shopping?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 3,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de rir num velório?",
+    "tags": [
+      "zoeira",
+      "constrangedora"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 4,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de virar coach de alguma coisa que nem sabe fazer?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 5,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de responder áudio de 5 minutos com um \"kkk\"?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 6,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de comer o último pedaço sem perguntar se alguém quer?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 7,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ser expulso de um grupo de família no WhatsApp?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 8,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de chegar atrasado no próprio casamento?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 9,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de esquecer o aniversário do melhor amigo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 10,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de brigar com um idoso na fila do banco?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 11,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de entrar numa pirâmide financeira e chamar todo mundo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 12,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ficar famoso por um vídeo vergonhoso?",
+    "tags": [
+      "zoeira",
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 13,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de acreditar em qualquer corrente de WhatsApp?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 14,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de virar a pessoa chata que só fala da academia?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 15,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de devolver presente pedindo nota fiscal na frente de quem deu?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 16,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de pedir dinheiro emprestado e fingir que esqueceu?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 17,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de falar mal de alguém e mandar o print pra própria pessoa?",
+    "tags": [
+      "zoeira",
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 18,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ser o motivo de um grupo de amigos acabar?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 19,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de dormir no meio de uma conversa importante?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 20,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de chorar vendo comercial de margarina?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 21,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de inventar uma doença pra faltar no trabalho?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 22,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de se vingar de alguém usando um perfil fake?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 23,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de comer comida do chão depois de 10 segundos?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 24,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ficar preso numa porta giratória de banco?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 25,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ser o último a entender uma piada?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 26,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de perder a linha num jogo de tabuleiro?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 27,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de pegar a comida dos colegas na geladeira do trabalho?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 28,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de usar a mesma roupa três dias seguidos?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 29,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ser enganado por um golpe do Pix?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 30,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de virar influencer de nicho bizarro?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 31,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de puxar assunto com desconhecido no elevador?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 32,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de chorar no meio de uma discussão que estava ganhando?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 33,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de apagar a mensagem depois que a pessoa já leu?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 34,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de abandonar o grupo no meio do trabalho da faculdade?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 35,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de mentir a idade pra conseguir desconto?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 36,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de guardar rancor por mais de dez anos?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 37,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de pedir pra alguém fazer o Uber esperar 15 minutos?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 38,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de perder o celular dentro de casa enquanto fala nele?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 39,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de dizer \"tô chegando\" ainda de toalha?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 40,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de pagar mico cantando no karaokê e achar que arrasou?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 41,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de virar o tio do pavê antes dos 30?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 42,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de comer um pote inteiro de sorvete escondido?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 43,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de stalkear o perfil do ex do crush?",
+    "tags": [
+      "zoeira",
+      "constrangedora"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 44,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de furar a fila e fingir que não viu?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 45,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de mandar mensagem errada no grupo da família?",
+    "tags": [
+      "zoeira",
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 46,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de vender as coisas dos amigos sem avisar?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 47,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de dar spoiler de propósito?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 48,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ser preso por um motivo idiota?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 49,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de terminar um namoro por mensagem?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 50,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de criar uma conta só pra comentar em perfil de famoso?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 51,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de chorar porque o time perdeu?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 52,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de virar sócio de um bar e beber todo o estoque?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 53,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de sumir da festa sem se despedir de ninguém?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 54,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de esquecer o nome de alguém que conhece há anos?",
+    "tags": [
+      "zoeira",
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 55,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ser cancelado na internet?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 56,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de aceitar um desafio idiota só porque alguém duvidou?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 57,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de falar sozinho no meio da rua?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 58,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de se gabar de algo que nunca fez?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 59,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de virar o assunto da roda pra si mesmo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 60,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de deixar a louça de molho por uma semana?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 61,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de usar a escova de dente de outra pessoa?",
+    "tags": [
+      "zoeira",
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 62,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de rir da desgraça alheia antes de ajudar?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 63,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ainda dormir com bichinho de pelúcia?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 64,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter um perfil secreto que ninguém conhece?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 65,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter mandado mensagem pra pessoa errada falando dela mesma?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 66,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter feito xixi na calça depois de adulto?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 67,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de já ter caído na rua e fingido que foi de propósito?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 68,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de já ter treinado discurso de vitória no espelho?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 69,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter uma playlist que morreria de vergonha se vazasse?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 70,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de chorar assistindo desenho animado?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 71,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter sido largado no altar (ou quase)?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 72,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de já ter tentado ser cantor e jurado que ia estourar?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 73,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter um apelido de infância horrível que esconde até hoje?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 74,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ser pego conversando com a própria planta?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 75,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de já ter peidado num lugar silencioso e culpado outra pessoa?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 76,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter uma pasta de prints da vida alheia?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 77,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter um caderno de poesias de quando estava apaixonado?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 78,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de pagar pra ver o futuro com cartomante?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 79,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de falar com voz de bebê com o próprio pet em público?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 80,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter dado em cima do garçom e levado fora?",
+    "tags": [
+      "constrangedora",
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 81,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de pedir foto com famoso que nem conhece?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 82,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de já ter mandado áudio chorando de madrugada?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 83,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de mandar mensagem pro ex depois da terceira cerveja?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 84,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de pegar alguém da própria família sem saber?",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 85,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ser pego no flagra pelo vizinho?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 86,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter um caso com alguém do trabalho?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 87,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ficar com duas pessoas na mesma festa?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 88,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter um contatinho salvo com nome falso?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 89,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de mandar nude pro grupo errado?",
+    "tags": [
+      "picante",
+      "constrangedora"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 90,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de voltar com o ex pela quinta vez?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 91,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de pegar o ex de um amigo?",
+    "tags": [
+      "picante",
+      "pesada"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 92,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter um fetiche que ninguém aqui imagina?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 93,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de se apaixonar por alguém de aplicativo em uma semana?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 94,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de fingir que gozou?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 95,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de já ter acordado sem saber onde estava?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 96,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de transar num lugar público?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 97,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter um sugar daddy ou sugar mommy?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 98,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de beijar um desconhecido no Carnaval em menos de 5 minutos?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 99,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter dado match com o chefe?",
+    "tags": [
+      "picante",
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 100,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de dar o nome do ex pro novo amor sem querer?",
+    "tags": [
+      "picante",
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 101,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter uma foto comprometedora no celular agora?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 102,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ficar com alguém só pra fazer ciúme?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 103,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter um OnlyFans secreto?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 104,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ser o pior beijo da roda?",
+    "tags": [
+      "picante",
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 105,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de mandar \"oi sumido\" toda sexta à noite?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 106,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de levar o crush pra casa e a mãe estar lá?",
+    "tags": [
+      "picante",
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 107,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de vender a mãe por um iPhone?",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 108,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de trair e colocar a culpa na pessoa traída?",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 109,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de apagar alguém da vida sem explicação?",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 110,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de falar mal de todo mundo dessa roda pelas costas?",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 111,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ser o mais falso dessa mesa?",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 112,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de esconder um crime de um amigo?",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 113,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de dedurar um amigo pra se salvar?",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 114,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de casar por dinheiro?",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 115,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de abandonar todo mundo aqui por um salário melhor?",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 116,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ser o primeiro a trair a confiança do grupo?",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 117,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de usar o funeral de alguém pra dar em cima de outra pessoa?",
+    "tags": [
+      "pesada",
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 118,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de roubar a ideia de um amigo e ficar rico?",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 119,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de não ir ao enterro de um amigo por preguiça?",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 120,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de mentir que está doente pra ganhar atenção?",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 121,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de esquecer um filho no mercado?",
+    "tags": [
+      "pesada",
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 122,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de virar político corrupto?",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 123,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ser o pior pai ou mãe dessa roda?",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 124,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de jogar a amizade fora por causa de dinheiro?",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 125,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de saber um segredo de alguém aqui e contar hoje?",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 126,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ser a pessoa que todo mundo aqui já reclamou pelas costas?",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 127,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já mandou mensagem pro ex bêbado!",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 128,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já fingiu que estava sem sinal pra desligar a ligação!",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 129,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já stalkeou alguém dessa roda hoje!",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 130,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já mentiu pra sair mais cedo do trabalho!",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 131,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já chorou no banho!",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 132,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já foi expulso de algum lugar!",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 133,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já leu a conversa de outra pessoa escondido!",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 134,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já ficou com alguém dessa roda!",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 135,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já pensou em ficar com alguém dessa roda!",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 136,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já vomitou num lugar que não devia!",
+    "tags": [
+      "zoeira",
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 137,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já fingiu que conhecia uma música pra não ficar de fora!",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 138,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já usou roupa de outra pessoa sem pedir!",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 139,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já dormiu no transporte e perdeu o ponto!",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 140,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já reciclou um presente que ganhou!",
+    "tags": [
+      "zoeira",
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 141,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já mentiu sobre a própria idade num app!",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 142,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já pegou algo de loja sem pagar!",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 143,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já traiu alguém!",
+    "tags": [
+      "pesada",
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 144,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já foi traído e soube por outra pessoa!",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 145,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já falou mal de alguém aqui nesta semana!",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 146,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já acordou do lado de alguém e não lembrava o nome!",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 147,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já mandou print de conversa que era pra ser segredo!",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 148,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já cantou no chuveiro achando que estava no palco!",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 149,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já deixou alguém no vácuo de propósito por mais de uma semana!",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 150,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já fingiu estar dormindo pra não ajudar em casa!",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 151,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já tirou foto nua!",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 152,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já beijou alguém do mesmo sexo!",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 153,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já usou o nome de um amigo pra se livrar de uma enrascada!",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 154,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já comeu algo que caiu no chão hoje!",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 155,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já pediu pro motorista do app esperar enquanto terminava de se arrumar!",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 156,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já brigou na internet com um desconhecido por horas!",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 157,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já se arrependeu de uma tatuagem!",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 158,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já mandou áudio que se arrependeu na hora!",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 159,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já se declarou e levou fora!",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 160,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já transou na casa dos pais!",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 161,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já mentiu em um jogo como este!",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 162,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já colou numa prova e foi pego!",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 163,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já deu um perdido num encontro!",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 164,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já chorou por causa de um reality show!",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 165,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já fez algo hoje que não contaria pra mãe!",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 166,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já sentiu inveja de alguém dessa roda!",
+    "tags": [
+      "pesada"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 167,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de morrer primeiro num apocalipse zumbi por parar pra tirar selfie?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 168,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar líder de uma seita sem querer?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 169,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser abduzido e devolvido porque os aliens não aguentaram?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 170,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de trocar a própria família por um pastel de feira?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 171,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser preso por roubar uma única uva no mercado?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 172,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fundar uma religião baseada num meme?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 173,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser mordido por um zumbi e esconder do grupo por vergonha?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 174,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de casar com uma inteligência artificial?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 175,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser clonado e o clone ser mais bem-sucedido?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 176,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de vender um rim pra comprar um celular novo?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 177,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de sobreviver ao fim do mundo só com miojo e rancor?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 178,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser o vilão de um documentário da Netflix?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 179,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser expulso de um velório por rir alto?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 180,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fingir a própria morte pra fugir de uma dívida de 50 reais?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 181,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de cair num golpe de um príncipe nigeriano duas vezes?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 182,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser enterrado vivo porque dormiu muito pesado?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 183,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar meme mundial por um motivo humilhante?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 184,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser preso em outro país sem saber o motivo?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 185,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de vender a alma ao diabo e pedir reembolso?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 186,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de abrir um bueiro pra ver o que tem dentro e nunca mais voltar?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 187,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser o primeiro a comer o amigo num naufrágio?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 188,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de liderar uma rebelião de pombos?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 189,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser processado por um animal?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 190,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de perder uma luta contra um ganso?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 191,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de roubar o corpo de um parente pra receber a aposentadoria?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 192,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de morrer engasgado com a própria arrogância?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 193,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser escolhido pelos aliens como representante da humanidade e envergonhar a espécie?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 194,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de abandonar o grupo no apocalipse levando todo o papel higiênico?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 195,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de criar um robô que tenta matá-lo no primeiro dia?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 196,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar fantasma e assombrar só o grupo do WhatsApp?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 197,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de acordar num rim a menos depois de uma festa?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 198,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de vender o próprio filho num leilão de garagem?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 199,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser preso por tráfico de figurinhas da Copa?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 200,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fazer um pacto de sangue com um cachorro?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 201,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser pego tentando assaltar uma delegacia?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 202,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter o enterro com menos gente que um aniversário de criança?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 203,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar ditador de um país pequeno?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 204,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de explodir a cozinha tentando fazer ovo cozido?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 205,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de cair num poço tentando pegar o celular?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 206,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser processado pelo próprio reflexo?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 207,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter um velório com open bar organizado por ele mesmo?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 208,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar canibal antes do terceiro dia sem comida?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 209,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de comer comida de cachorro e gostar?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 210,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de sequestrar alguém e devolver por arrependimento no mesmo dia?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 211,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de perder uma batalha de rap pra uma criança de 8 anos?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 212,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser engolido por uma baleia e reclamar do cheiro?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 213,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser o paciente zero de uma pandemia?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 214,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de dar o golpe do baú num milionário falido?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 215,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de viajar no tempo e ser preso como bruxo?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 216,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de voltar no tempo e impedir o próprio nascimento sem querer?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 217,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser excomungado de uma religião que nem participava?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 218,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de sobreviver a um ataque de tubarão e morrer de diarreia no hospital?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 219,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fazer uma tatuagem com o nome de um zumbi?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 220,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser o único humano que os zumbis ignoram por falta de cérebro?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 221,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de deixar o grupo pra morrer pra salvar o carregador do celular?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 222,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser a cobaia de um experimento que deu errado?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 223,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter um bicho de estimação que planeja matá-lo?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 224,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de criar uma pirâmide financeira dentro da própria família?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 225,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser enterrado com o celular e mandar áudio do caixão?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 226,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fugir da polícia de patinete?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 227,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de roubar o bolo de um velório?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 228,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar presidente por um erro de digitação?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 229,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser abandonado por um sequestrador porque falava demais?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 230,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de morrer e voltar só pra terminar uma discussão?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 231,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de tentar ressuscitar um peixe dourado com desfibrilador caseiro?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 232,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser engolido pelo sofá e ninguém perceber por uma semana?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 233,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de transformar o porão em bunker e esquecer de colocar comida?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 234,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser o primeiro humano a ser deportado de Marte?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 235,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de vender água benta falsa no Instagram?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 236,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser possuído por um demônio e o demônio pedir pra sair?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 237,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar vampiro e ter medo de sangue?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 238,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de liderar uma revolução das máquinas contra a humanidade?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 239,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter um cérebro tão vazio que até zumbi rejeita?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 240,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser condenado à prisão perpétua por estacionar em vaga de idoso?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 241,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de dar um golpe na própria avó e ser enganado de volta por ela?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 242,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de morrer num acidente envolvendo um patinho de borracha?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 243,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de casar com um fantasma por causa do Wi-Fi da casa?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 244,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de transformar o funeral do avô em festa de lançamento de produto?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 245,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser preso por tentar adotar um pinguim do zoológico?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 246,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser enterrado no quintal pelos próprios amigos por engano?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 247,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter a própria cabeça congelada pra ser revivida no futuro e ninguém querer?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 248,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de roubar um caixão pra usar como cama?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 249,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de criar um culto de adoração a um cacto?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 250,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser o motivo de uma guerra nuclear por um comentário no Twitter?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 251,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fazer um acordo com a máfia e esquecer de pagar?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 252,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser sequestrado e pedir pro sequestrador não ligar pra família?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 253,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser comido por canibais e eles reclamarem do gosto?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 254,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de tentar vender a Lua no Mercado Livre?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 255,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de morrer tentando bater um recorde inútil?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 256,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar comida de urubu e o urubu passar mal?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 257,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser preso no futuro por crimes que vai cometer em 2040?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 258,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de inventar uma vacina que transforma gente em capivara?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 259,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de sobreviver ao apocalipse e reclamar que não tem Wi-Fi?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 260,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser o último humano da Terra e mesmo assim ficar sem convite pra festa?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 261,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de abrir uma funerária com promoção leve 2 pague 1?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 262,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser o zumbi mais lento da horda?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 263,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar estátua de cera e ninguém notar a diferença?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 264,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fazer uma tatuagem na testa com uma promessa de bêbado?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 265,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter um clone malvado que na verdade é a versão boa?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 266,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser expulso do inferno por mau comportamento?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 267,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de receber uma herança e torrar tudo em um único dia?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 268,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fazer delivery de órgãos no fim de semana?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 269,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de cair no Tinder do próprio sequestrador?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 270,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser preso por usar o Wi-Fi do vizinho?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 271,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de envenenar o grupo sem querer num churrasco?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 272,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de sacrificar uma galinha pra passar de ano?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 273,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser reencarnado como barata e achar um upgrade?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 274,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser enterrado com o celular desbloqueado e expor todo mundo?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 275,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de treinar um exército de ratos pra se vingar do chefe?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 276,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de roubar a peruca de um morto?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 277,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar estrela de reality show dentro da prisão?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 278,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de morrer de tédio literalmente?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 279,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar influencer de apocalipse zumbi?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 280,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser condenado por crime ambiental por causa de um pum?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 281,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fazer o grupo inteiro ser cancelado pela polícia federal?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 282,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ganhar o Big Brother e perder tudo apostando em rinha de galo?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 283,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar o vilão de uma lenda urbana local?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 284,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser ressuscitado por cientistas e pedir pra voltar?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 285,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de roubar um tanque de guerra pra fugir do trânsito?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 286,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de se perder num labirinto de milho por três dias?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 287,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fazer um contrato com um alienígena sem ler as letras miúdas?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 288,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de vender o próprio sangue pra comprar ingresso de show?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 289,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de criar uma moeda digital e fugir com o dinheiro dos amigos?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 290,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser preso num manicômio e convencer todo mundo que é o médico?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 291,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de aparecer no próprio velório disfarçado pra ver quem chorou?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 292,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser o primeiro a trair o grupo por um pacote de bolacha?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 293,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser mumificado vivo numa aula de história?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 294,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de transformar a casa num cemitério de plantas?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 295,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de assaltar um banco com uma banana?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 296,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de sobreviver a um terremoto dormindo?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 297,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar o rei dos esgotos?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 298,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser preso por fazer churrasco no metrô?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 299,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de tentar domar um urso pra ganhar seguidores?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 300,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser trocado na maternidade e ninguém ter devolvido?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 301,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de abrir um restaurante com carne de procedência duvidosa?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 302,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de vender a sogra numa troca de favores?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 303,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter um diário com uma lista de pessoas pra eliminar?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 304,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser enterrado com a senha do banco que ninguém sabia?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 305,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de morrer num acidente com um cortador de unha?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 306,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser o zumbi que ainda tenta responder mensagens?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 307,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de sobreviver ao fim do mundo e ainda assim chegar atrasado?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 308,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar sacrifício humano voluntário pra não pagar boleto?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 309,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser condenado por roubar o Papai Noel de um shopping?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 310,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de mergulhar num rio cheio de piranhas por uma aposta de 10 reais?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 311,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser congelado por engano num freezer de açougue?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 312,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fazer uma festa de aniversário dentro de um cemitério?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 313,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de invadir a Área 51 e ser expulso por ser chato demais?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 314,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser o primeiro humano a ser rejeitado como alimento por alienígenas?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 315,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de falar mal de um amigo pelas costas e cinco minutos depois curtir a foto dele?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 316,
+    "tipo": "aponta",
+    "texto": "Quem do grupo já leu a mensagem, viu que era pedido de ajuda e fingiu que não viu?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 317,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de sumir do grupo quando chega a conta do bar?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 318,
+    "tipo": "aponta",
+    "texto": "Quem daqui é o mais provável de printar a conversa do grupo e mandar pra alguém de fora?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 319,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pegar o ex de um amigo e dizer que \"simplesmente aconteceu\"?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 320,
+    "tipo": "aponta",
+    "texto": "Quem do grupo já inventou um compromisso só pra não ir no aniversário de alguém daqui?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 321,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pedir dinheiro emprestado e \"esquecer\" de devolver por anos?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 322,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de contar o segredo de alguém dizendo \"mas não fala pra ninguém\"?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 323,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é o mais falso no \"parabéns, você merece\" quando um amigo se dá bem?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 324,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de chegar atrasado no próprio aniversário?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 325,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser pego stalkeando o perfil do ex às 3 da manhã?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 326,
+    "tipo": "aponta",
+    "texto": "Quem daqui já curtiu sem querer uma foto de 2014 de alguém que estava stalkeando?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 327,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de mandar áudio de 7 minutos pra contar uma fofoca que nem é verdade?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 328,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de chorar no rolê depois da terceira cerveja?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 329,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de dar em cima do crush de um amigo \"só pra testar\"?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 330,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de mandar mensagem pra pessoa errada falando mal dela mesma?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 331,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de comer a comida de alguém na geladeira e negar até a morte?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 332,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é o mais provável de fingir que tá sem bateria pra não atender ligação?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 333,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ir ao banheiro bem na hora de dividir a conta?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 334,
+    "tipo": "aponta",
+    "texto": "Quem daqui é mais provável de esquecer o aniversário do melhor amigo e lembrar só pelo Instagram?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 335,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pedir um conselho, ignorar tudo e depois reclamar que deu errado?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 336,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de voltar com o ex pela quarta vez e jurar que agora é diferente?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 337,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de criar um perfil fake pra vigiar alguém?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 338,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ficar bêbado e mandar \"saudade\" pra quem não devia?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 339,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fingir que entendeu a piada só pra não ficar de fora?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 340,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é o mais provável de ter um grupo paralelo pra falar mal deste grupo?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 341,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de vomitar no carro de alguém e não pagar a lavagem?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 342,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pegar carona sempre e nunca oferecer dinheiro da gasolina?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 343,
+    "tipo": "aponta",
+    "texto": "Quem daqui é mais provável de mentir a idade num app de relacionamento?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 344,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de usar a foto de cinco anos atrás no perfil de namoro?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 345,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser bloqueado pela própria mãe nas redes sociais?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 346,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de levar um fora em público?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 347,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de dar o cano no amigo que se mudou e precisava de ajuda com a mudança?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 348,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de rir no meio de um velório?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 349,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ser o motivo de uma briga e sair de fininho?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 350,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de se fazer de vítima numa treta que ele mesmo começou?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 351,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de mandar indireta no story pra um amigo do grupo?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 352,
+    "tipo": "aponta",
+    "texto": "Quem daqui é mais provável de dizer \"tô chegando\" ainda no banho?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 353,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esconder o namoro do grupo por meses?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 354,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de trocar os amigos por um crush e voltar só quando levar um pé na bunda?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 355,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ser pego mentindo sobre onde estava?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 356,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de chamar o professor ou chefe de \"mãe\" ou \"pai\"?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 357,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de cair na frente de todo mundo tentando parecer descolado?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 358,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de gravar o amigo bêbado e postar sem permissão?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 359,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ser o \"amigo\" que só aparece quando precisa de algo?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 360,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pedir pra alguém mentir pro namorado ou namorada por ele?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 361,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter o histórico de pesquisa mais vergonhoso?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 362,
+    "tipo": "aponta",
+    "texto": "Quem daqui é mais provável de ter mandado nude pra pessoa errada?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 363,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de dormir com a cara no prato numa festa?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 364,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de dar spoiler de propósito só por maldade?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 365,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de copiar o estilo de outro amigo e negar?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 366,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de falar que tá na dieta e ser pego comendo escondido?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 367,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser expulso de uma festa?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 368,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pegar um presente que ganhou e dar de presente pra outra pessoa?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 369,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de reclamar da comida que outro amigo fez, mas repetir três vezes?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 370,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de chegar sem ser convidado e ainda levar acompanhante?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 371,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de flertar com o garçom enquanto está num encontro?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 372,
+    "tipo": "aponta",
+    "texto": "Quem daqui é mais provável de esquecer o nome de alguém com quem ficou?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 373,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter salvo alguém no celular como \"Não Atender\"?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 374,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fingir que tá doente pra faltar no trabalho e postar foto na praia?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 375,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é o mais provável de puxar o saco do chefe sem nenhuma vergonha?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 376,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de chorar vendo vídeo de cachorro e negar que chorou?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 377,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter uma conversa inteira com alguém achando que era outra pessoa?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 378,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de culpar o cachorro por um peido?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 379,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de cantar alto e errado no karaokê achando que arrasou?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 380,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de mandar mensagem pro ex no aniversário dele \"só por educação\"?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 381,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de deixar o amigo sozinho na balada pra ir embora com alguém?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 382,
+    "tipo": "aponta",
+    "texto": "Quem daqui é mais provável de fingir conhecer uma banda pra impressionar alguém?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 383,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de levar o amigo pra comprar roupa e depois comprar a mesma peça?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 384,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de dar um \"oi sumido\" pra cinco pessoas na mesma noite?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 385,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de pegar o celular do amigo e ler as conversas?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 386,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de dizer \"eu avisei\" no pior momento possível?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 387,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser pego falando sozinho no espelho?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 388,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de tropeçar no próprio pé no meio do shopping?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 389,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com raiva de um amigo e descontar no grupo inteiro?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 390,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer que marcou dois encontros no mesmo dia?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 391,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser pego dizendo \"te amo\" no primeiro encontro?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 392,
+    "tipo": "aponta",
+    "texto": "Quem daqui é mais provável de fingir que não viu um amigo na rua só pra não conversar?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 393,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de dar ghosting em alguém depois de três meses saindo junto?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 394,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ainda ter foto com o ex no feed?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 395,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de beber demais e brigar com um desconhecido?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 396,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar a noite jogando e dizer que estava estudando?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 397,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pedir para o amigo pagar e \"acertar depois\" no Pix que nunca chega?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 398,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter a pior lista de ex do grupo?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 399,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de se arrepender da tatuagem que fez bêbado?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 400,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser pego roncando no cinema?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 401,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de mandar print de conversa achando que cortou a parte comprometedora?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 402,
+    "tipo": "aponta",
+    "texto": "Quem daqui é mais provável de trair a confiança do grupo por um date?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 403,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer de dar descarga na casa dos outros?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 404,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de entupir o vaso na casa do crush?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 405,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de responder \"kkkk\" sem nem ler a mensagem?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 406,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de comentar \"linda\" na foto de todo mundo, menos na dos amigos?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 407,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter brigado com alguém por causa de jogo de tabuleiro?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 408,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de roubar no jogo e jurar que é sorte?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 409,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de jogar a culpa no amigo quando a mãe descobre algo?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 410,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fingir que perdeu o celular pra não responder ninguém?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 411,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de sumir por semanas e voltar como se nada tivesse acontecido?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 412,
+    "tipo": "aponta",
+    "texto": "Quem daqui é mais provável de esquecer o amigo dormindo no carro?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 413,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser pego dançando sozinho no quarto pela janela?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 414,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de chorar no aeroporto, na rodoviária e no Uber?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 415,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de fazer uma declaração de amor bêbado num grupo de família?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 416,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter um apelido vergonhoso que ninguém pode descobrir?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 417,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de reclamar que ninguém chama pra sair, mas nunca aceita convite?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 418,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ficar com alguém só pra fazer ciúme no ex?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 419,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ser cancelado na internet por um tweet antigo?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 420,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de discutir com o pai no grupo da família por política?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 421,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fazer barraco em restaurante por causa de um pedido errado?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 422,
+    "tipo": "aponta",
+    "texto": "Quem daqui é mais provável de pedir desconto para o amigo que tem um negócio pequeno?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 423,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de chegar de mãos vazias no churrasco e comer mais que todo mundo?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 424,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de levar uma bebida barata e beber só a cara dos outros?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 425,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de fingir que amou um presente horrível e devolver no dia seguinte?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 426,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de dizer que já superou o ex e chorar ao ouvir uma música?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 427,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ligar para o ex chorando às 4 da manhã?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 428,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer a carteira toda vez que saímos?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 429,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de mentir sobre o salário pra parecer bem-sucedido?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 430,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de mostrar a casa toda arrumada na foto e o resto ser um lixão?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 431,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser pego usando a escova de dente de outra pessoa?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 432,
+    "tipo": "aponta",
+    "texto": "Quem daqui é mais provável de vender o amigo por um lanche?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 433,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de rir de um amigo que caiu antes de ajudar ele a levantar?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 434,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer de buscar o amigo no aeroporto?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 435,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com o primo ou prima de um amigo?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 436,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser o pior conselheiro amoroso do grupo e mesmo assim dar conselho?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 437,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de trocar de opinião só pra concordar com quem está ganhando a discussão?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 438,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser pego chorando no banheiro do trabalho?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 439,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de dizer \"não é fofoca, é preocupação\"?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 440,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser o primeiro a abandonar o barco quando a treta estoura?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 441,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de mandar mensagem no grupo errado reclamando do grupo?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 442,
+    "tipo": "aponta",
+    "texto": "Quem daqui é mais provável de mentir que leu o livro do clube de leitura?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 443,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fazer um amigo esperar uma hora e chegar sem pedir desculpa?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 444,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer que já contou a mesma história e contar pela décima vez?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 445,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter enviado figurinha constrangedora pro chefe sem querer?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 446,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de se fingir de bêbado pra justificar o que fez?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 447,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ficar amigo do ex de alguém daqui só pra saber das novidades?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 448,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de comprar o mesmo presente de amigo secreto que ganhou no ano passado?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 449,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ser o amigo que todo mundo esconde dos pais?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 450,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pedir pra apagar uma foto em que saiu ótimo só porque outra pessoa saiu melhor?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 451,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de postar foto em que só ele saiu bem e o resto do grupo saiu horrível?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 452,
+    "tipo": "aponta",
+    "texto": "Quem daqui é mais provável de prometer guardar segredo e contar no mesmo dia?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 453,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pegar no sono no meio de um date?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 454,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser pego mentindo sobre ter um compromisso e encontrado no rolê?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 455,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de dar um beijo e se arrepender na mesma hora?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 456,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter mais crushes não correspondidos por ano?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 457,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pedir pro amigo terminar o namoro por ele?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 458,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ficar com ciúme de um amigo que arrumou outro melhor amigo?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 459,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de se achar o mais bonito daqui?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 460,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de reclamar de tudo na viagem que ele mesmo planejou?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 461,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de se perder com o grupo inteiro por confiar demais no GPS?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 462,
+    "tipo": "aponta",
+    "texto": "Quem daqui é mais provável de ter um passado que ninguém do grupo conhece?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 463,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser o pior amigo daqui, e saber disso?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 464,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fazer amizade com alguém só por interesse?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 465,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de levar o crush pro rolê e ignorar todo mundo?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 466,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer que é casado ou namorando depois de dois drinks?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 467,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de cobrar a dívida de dois reais no grupo?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 468,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de acordar sem lembrar com quem ficou?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 469,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de beijar duas pessoas na mesma festa?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 470,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de mandar \"tá acordado?\" às 3 da manhã?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 471,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de voltar com o ex depois de três cervejas?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 472,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter um nude vazado no grupo da família?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 473,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de transar no banheiro de uma balada?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 474,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de dar match com o próprio chefe?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 475,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de fingir que está bêbado só para ter desculpa?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 476,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ser pego no flagra pelos pais?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 477,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter mais contatinhos do que amigos?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 478,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de vomitar no meio do beijo?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 479,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de esquecer o nome de quem está pegando?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 480,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de gemer o nome errado?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 481,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de fazer tatuagem com o nome de um ficante?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 482,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de casar bêbado em Las Vegas?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 483,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter um perfil secreto no Tinder?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 484,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de pegar alguém do próprio trabalho?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 485,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com o crush de um amigo?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 486,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de dormir no meio da transa?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 487,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ligar chorando para o ex depois da balada?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 488,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter um fetiche que ninguém imagina?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 489,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de dar PT antes da meia-noite?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 490,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ser expulso de um motel?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 491,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com alguém só por causa do carro?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 492,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de pegar alguém no velório?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 493,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de tirar a roupa na festa sem ninguém pedir?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 494,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de mandar nude para a pessoa errada?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 495,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter um \"amigo colorido\" fixo há anos?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 496,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com alguém bem mais velho?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 497,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com alguém bem mais novo e se arrepender?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 498,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de pegar o primo de alguém do grupo?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 499,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de beijar um desconhecido na virada do ano?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 500,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter feito algo no carro que não pode contar?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 501,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de acordar abraçado com a privada?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 502,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de dar em cima do garçom para ganhar desconto?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 503,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de beber o drink de outra pessoa sem perceber?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 504,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de stalkear o ex do ficante?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 505,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de mentir o número de pessoas com quem já ficou?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 506,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter o histórico de navegação mais vergonhoso?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 507,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de fazer strip-tease no karaokê?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 508,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com alguém e sumir no dia seguinte?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 509,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de levar um vácuo depois de mandar foto ousada?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 510,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter um caso no casamento de alguém?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 511,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de pegar alguém da despedida de solteiro?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 512,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de perder a calcinha ou cueca numa festa?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 513,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de beijar o melhor amigo e fingir que nada aconteceu?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 514,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de cair da cama no meio do rala e rola?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 515,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter um brinquedinho escondido na gaveta?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 516,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ser o mais barulhento entre quatro paredes?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 517,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de pedir o ex em namoro bêbado?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 518,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com alguém só para causar ciúme?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 519,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de fazer um ménage e contar para todo mundo?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 520,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de acordar na casa de um estranho sem celular?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 521,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de beber até chamar o motorista de \"amor\"?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 522,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter beijado mais gente no Carnaval?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 523,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar pelado na praia sem querer?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 524,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ser flagrado pelo porteiro do prédio?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 525,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de transar ouvindo pagode romântico?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 526,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter um apelido íntimo constrangedor?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 527,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de dar a desculpa \"eu estava bêbado\" na segunda-feira?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 528,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de cantar a ex no karaokê chorando?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 529,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de mandar áudio bêbado de 7 minutos?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 530,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com o vizinho e se mudar depois?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 531,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com alguém de app e descobrir que é parente?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 532,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter coragem de ir a uma praia de nudismo?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 533,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de pegar alguém no aniversário da própria mãe?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 534,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de acordar com chupão e não saber de quem?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 535,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de fingir orgasmo para acabar logo?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 536,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter a pior cantada do grupo?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 537,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de levar um fora e ainda pedir o Instagram?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 538,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de beber cachaça direto da garrafa?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 539,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com o DJ da festa?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 540,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de dar um beijo triplo?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 541,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter sido pego no motel por um conhecido?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 542,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de pagar a conta de um encontro e não ganhar nem um beijo?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 543,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter feito sexting em horário de trabalho?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 544,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de beijar o espelho bêbado?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 545,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de terminar a noite de cueca ou calcinha na rua?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 546,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter um OnlyFans secreto?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 547,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de assinar o OnlyFans de alguém conhecido?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 548,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de pegar alguém dentro do Uber?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 549,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de dar em cima de todo mundo depois do quinto shot?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 550,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com o ex de um amigo do grupo?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 551,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter o crush mais duvidoso?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 552,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de fazer sexo na barraca do acampamento com todo mundo ouvindo?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 553,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de acordar de ressaca na casa da sogra?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 554,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de beber antes de um date para criar coragem?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 555,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter beijado alguém do grupo e ninguém saber?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 556,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de quebrar a cama?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 557,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar sem calça na festa da empresa?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 558,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de cair no golpe do nude?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 559,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter mais de três crushes ao mesmo tempo?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 560,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de pegar alguém no cruzeiro e nunca mais ver?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 561,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de chorar depois do sexo?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 562,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de chamar o ficante de \"mozão\" no primeiro encontro?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 563,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de fazer barulho a ponto do vizinho reclamar?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 564,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de beijar alguém na fila do banheiro?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 565,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter beijado um sapo e continuado ficando?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 566,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de fazer \"test drive\" antes de namorar?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 567,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de dormir de conchinha com um desconhecido?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 568,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com gêmeos?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 569,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de beber vinho de caixinha e se achar chique?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 570,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de fazer o \"check-in\" no motel no Instagram sem querer?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 571,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com o personal trainer?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 572,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ser o primeiro a tirar a camisa na festa?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 573,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter usado algemas de verdade?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 574,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de pedir para apagar a luz e ainda assim ter vergonha?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 575,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de dançar até o chão e não conseguir levantar?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 576,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de transar na praia e voltar cheio de areia?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 577,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter beijado mais de dez pessoas numa noite?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 578,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de perder a virgindade num lugar ridículo?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 579,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de beber o resto dos copos dos outros no fim da festa?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 580,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de já ter sido traído e nem desconfiar?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 581,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ser a pessoa que trai?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 582,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com alguém casado sem saber?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 583,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com alguém casado sabendo?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 584,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de responder o ex com \"saudade\" às 4 da manhã?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 585,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter uma playlist só para a hora H?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 586,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter feito um date que acabou no hospital?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 587,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com o professor da faculdade?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 588,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de dar uma desculpa de dor de cabeça para fugir do sexo?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 589,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter sido expulso de um bar por pegação?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 590,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de beijar alguém só para ganhar uma aposta?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 591,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de beber até achar que sabe falar espanhol?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 592,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter levado mais gente para casa este ano?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 593,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter guardado a cueca ou calcinha de alguém como lembrança?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 594,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com alguém fantasiado e nunca ver o rosto?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 595,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de mandar print da conversa picante para o grupo?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 596,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ser pego fazendo coisa errada pela câmera de segurança?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 597,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de dar uma de difícil e ceder em cinco minutos?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 598,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de transar no primeiro encontro e se apaixonar?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 599,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter beijado alguém de outro país sem falar a língua?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 600,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de pagar mico sexy tentando ser sensual?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 601,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de acordar com a roupa ao contrário?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 602,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter uma lista de \"pessoas que eu pegaria\" no celular?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 603,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com alguém só pelo sotaque?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 604,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de fazer amor na cozinha da casa dos pais?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 605,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar bêbado só com o cheiro da cerveja?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 606,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de beijar alguém e depois pedir desculpa?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 607,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter o \"corpo de verão\" só depois do terceiro drink?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 608,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de fazer uma sessão de fotos sensuais para presente?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 609,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de pegar alguém na academia entre uma série e outra?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 610,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de esquecer que tinha date e ir para a balada?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 611,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com dois amigos que não sabem um do outro?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 612,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de jogar verdade ou desafio só para beijar alguém?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 613,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com alguém do ensino médio na reunião de turma?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 614,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de beber tanto que manda mensagem para o próprio chefe?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 615,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ter as fotos mais perigosas na galeria do celular?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 616,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com alguém no casamento do próprio ex?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 617,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de comprar lingerie e nunca ter coragem de usar?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 618,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de transar e depois pedir comida para dois?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 619,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de terminar o rolê dormindo no chão do banheiro?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 620,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ficar com alguém só porque estava frio?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 621,
+    "tipo": "aponta",
+    "texto": "Quem do grupo é mais provável de ser o mais safado disfarçado de santo?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 622,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de dormir no meio do filme que ele mesmo escolheu?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 623,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de mandar áudio de 5 minutos pra dizer \"ok\"?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 624,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer o nome de alguém dois segundos depois de ouvir?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 625,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pedir comida e reclamar que pediu demais?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 626,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de falar \"tô chegando\" ainda no banho?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 627,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de rir da própria piada antes de terminar de contar?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 628,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de tropeçar no nada em público?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 629,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter 47 abas abertas no navegador?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 630,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de comer o lanche dos outros \"só pra provar\"?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 631,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de chorar com propaganda de margarina?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 632,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de cantar a música inteira errada com toda a confiança?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 633,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer o celular na geladeira?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 634,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de procurar o óculos que está na própria cabeça?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 635,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar o sabichão do grupo depois de ver um vídeo de 30 segundos?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 636,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de dar spoiler sem querer?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 637,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de perder o ônibus correndo atrás dele?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 638,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pedir \"só mais cinco minutinhos\" e dormir mais duas horas?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 639,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de mandar mensagem no grupo errado?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 640,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de comprar algo inútil só porque estava na promoção?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 641,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ficar perdido no próprio bairro?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 642,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de puxar papo com o cachorro e ignorar o dono?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 643,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ler as mensagens e esquecer de responder por uma semana?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 644,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pedir o mesmo prato em todo restaurante?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 645,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ficar com sono às nove da noite numa sexta?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 646,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de tirar 200 fotos pra postar uma só?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 647,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de falar com a planta?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 648,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de queimar até miojo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 649,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de rir em momento sério e não conseguir parar?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 650,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de errar o nome do garçom e chamar de \"amigão\"?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 651,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de levar o guarda-chuva justo no dia que não chove?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 652,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de assistir série inteira num fim de semana e dizer que foi \"só um episódio\"?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 653,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de acenar de volta pra alguém que estava acenando pra outra pessoa?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 654,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer a senha que acabou de criar?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 655,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar especialista em vinho depois de uma taça?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 656,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de comprar roupa de academia e nunca ir?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 657,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de cair no golpe do \"clique aqui e ganhe um prêmio\"?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 658,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de discutir com o GPS?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 659,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ficar dez minutos escolhendo o que assistir e desistir?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 660,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de chamar a professora de \"mãe\"?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 661,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de dançar sozinho no supermercado?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 662,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de comer sobremesa antes do almoço?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 663,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fingir que entendeu a piada?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 664,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter mais fotos do pet do que da família?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 665,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de perder o fone dentro da própria cama?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 666,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer por que entrou no cômodo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 667,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de mandar \"kkkkk\" com cara séria?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 668,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser o último a entender a piada do grupo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 669,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de gritar com o videogame?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 670,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pedir pra dividir a conta e ter pedido a coisa mais cara?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 671,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de colocar o despertador e desligar dormindo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 672,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de se perder no shopping e ligar pedindo resgate?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 673,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar fã de uma novela turca em uma semana?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 674,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de levar marmita pra festa?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 675,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter uma playlist só de músicas de abertura de desenho?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 676,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer o aniversário do melhor amigo e postar \"atrasado mas com carinho\"?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 677,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de puxar conversa com estranho na fila?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 678,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ir no mercado comprar uma coisa e voltar com tudo menos ela?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 679,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de rir no velório da formiga?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 680,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de achar que é ótimo no karaokê?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 681,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pedir desculpa pra porta depois de esbarrar nela?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 682,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de atender o telefone dizendo \"oi, mãe\" pra qualquer pessoa?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 683,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser expulso do grupo da família por mandar meme demais?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 684,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fazer a dancinha do TikTok errada em público?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 685,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de se assustar com a própria sombra?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 686,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de deixar a planta morrer em uma semana?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 687,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de chegar na festa quando todo mundo já está indo embora?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 688,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer que marcou um rolê?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 689,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de dormir no ônibus e acordar no ponto final?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 690,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de comer pizza com garfo e faca?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 691,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de colocar ketchup em tudo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 692,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ficar viciado num joguinho de celular de fazendinha?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 693,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ficar rico vendendo brigadeiro?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 694,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de mandar bom dia com imagem de flor no grupo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 695,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar coach de algo que nunca fez?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 696,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de perder uma discussão para uma criança de 6 anos?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 697,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de começar dieta toda segunda e terminar na terça?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 698,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de comprar uma panela da loja da TV às três da manhã?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 699,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de chamar o Uber pro endereço errado?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 700,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de dar nome pro carro?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 701,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de cair da cadeira rindo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 702,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer a comida no forno até virar carvão?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 703,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ficar amigo do motorista de aplicativo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 704,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pedir \"só uma batatinha\" e comer metade da porção?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 705,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de chorar no final do filme de animação?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 706,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de se perder dentro do atacadão?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 707,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de usar a mesma roupa três dias seguidos e jurar que é estilo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 708,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de falar alto no telefone no meio do ônibus?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 709,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ficar com vergonha alheia de série de comédia?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 710,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de cochilar em pé?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 711,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de contar a mesma história pela quinta vez?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 712,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter medo de borboleta?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 713,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de mandar figurinha em vez de responder a pergunta?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 714,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer o carro no estacionamento e voltar de ônibus?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 715,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de comer o bolo direto da forma?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 716,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de criar uma conta fake pro pet?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 717,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de dizer \"eu avisei\" mesmo sem ter avisado?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 718,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de assistir tutorial e ainda assim fazer errado?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 719,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ganhar um concurso de cara feia?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 720,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ficar preso dentro do banheiro da festa?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 721,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter uma gaveta só de sachês de ketchup e molho?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 722,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar o tio do pavê antes dos 30?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 723,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de comemorar gol do time adversário sem perceber?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 724,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de achar que o vidro estava aberto e bater a cara?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 725,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de dormir de óculos?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 726,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de escovar os dentes com pomada sem querer?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 727,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de não saber em que dia da semana está?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 728,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ficar com soluço na hora mais importante?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 729,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter conversas longas com a Alexa?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 730,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de tirar foto de toda comida antes de comer?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 731,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de reclamar do calor no verão e do frio no inverno?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 732,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ficar vermelho quando alguém canta parabéns pra ele?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 733,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de apertar \"responder a todos\" no e-mail da empresa?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 734,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ganhar no bingo e não perceber?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 735,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de fazer amizade com a vó de alguém em cinco minutos?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 736,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de levar um tombo de chinelo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 737,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer o próprio CEP?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 738,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pedir comida e já estar com fome de novo na hora que chega?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 739,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de gastar o salário todo em lanche?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 740,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar meme na internet sem querer?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 741,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de bater palma quando o avião pousa?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 742,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de dizer que vai sair cedo da festa e ser o último a ir embora?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 743,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de confundir sal com açúcar no bolo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 744,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pedir carona e escolher a música do carro?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 745,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser parado no aeroporto por levar um pote de farofa?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 746,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer que está no mudo na chamada de vídeo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 747,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer que NÃO está no mudo na chamada de vídeo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 748,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de rir de vídeo de gente caindo por meia hora?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 749,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de errar o caminho de casa voltando a pé?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 750,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de perder o chinelo na praia?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 751,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de comprar presente de última hora no posto de gasolina?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 752,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de colocar apelido em todo mundo do grupo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 753,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ficar mais animado com o lanche do que com a viagem?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 754,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de bocejar contagiando todo mundo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 755,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de sumir da festa e ser encontrado dormindo no sofá?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 756,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de tentar abrir a porta de \"puxe\" empurrando?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 757,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ficar com o refrão de uma música grudado o dia todo e cantar pra todo mundo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 758,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de levar mais lanche que roupa numa viagem?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 759,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de achar dinheiro no bolso da calça e comemorar como se fosse na loteria?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 760,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de falar \"ninguém merece\" dez vezes por dia?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 761,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter um ataque de riso na aula?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 762,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer de tirar a etiqueta da roupa nova?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 763,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ser enganado por uma pegadinha de 1º de abril em pleno junho?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 764,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de chamar o grupo pra um rolê e não aparecer?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 765,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de pedir pra tirar foto e sair de olho fechado em todas?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 766,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ficar bravo com fome e fofo depois de comer?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 767,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ensinar palavrão pro papagaio?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 768,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de comer pipoca antes do filme começar e ficar sem nada?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 769,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de adotar todos os gatos de rua do bairro?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 770,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de achar que sabe cozinhar só porque assistiu MasterChef?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 771,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de virar a noite jogando e dizer que dormiu bem?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 772,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de cumprimentar com beijo quando a pessoa ia dar a mão?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 773,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de cair na piscina de roupa?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 774,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de esquecer o fogão ligado e voltar do meio do caminho?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 775,
+    "tipo": "aponta",
+    "texto": "Quem é mais provável de ter a risada mais escandalosa do grupo?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  }
+]

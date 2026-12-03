@@ -1,0 +1,517 @@
+[
+  {
+    "id": 1,
+    "texto": "Durante sua infância, Salvador Dali fez centenas de pinturas de _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 2,
+    "texto": "O que é mais emo?",
+    "lacunas": 1
+  },
+  {
+    "id": 3,
+    "texto": "É uma pena que as crianças hoje em dia estão todas envolvidas em _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 4,
+    "texto": "Em 1000 anos, quando dinheiro de papel for apenas uma lembrança distante, _____ será nossa moeda.",
+    "lacunas": 1
+  },
+  {
+    "id": 5,
+    "texto": "A CBF proíbe _____ por proporcionar vantagem desleal ao jogador.",
+    "lacunas": 1
+  },
+  {
+    "id": 6,
+    "texto": "Qual é o prazer proibido do Batman?",
+    "lacunas": 1
+  },
+  {
+    "id": 7,
+    "texto": "Professora, não pude terminar a lição de casa por causa de _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 8,
+    "texto": "O que eu trouxe do paraguai?",
+    "lacunas": 1
+  },
+  {
+    "id": 9,
+    "texto": "Papai, por que mamãe está chorando?",
+    "lacunas": 1
+  },
+  {
+    "id": 10,
+    "texto": "Vem aí o novo livro de J. K. Rowling, Harry Potter e a Câmara de _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 11,
+    "texto": "A Infraero agora proíbe _____ em aviões.",
+    "lacunas": 1
+  },
+  {
+    "id": 12,
+    "texto": "_____ é impossível comer um só!",
+    "lacunas": 1
+  },
+  {
+    "id": 13,
+    "texto": "_____? Tem um APP para isso.",
+    "lacunas": 1
+  },
+  {
+    "id": 14,
+    "texto": "Enquanto EUA e URSS competiam na corrida espacial, o Brasil investia pesado em _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 15,
+    "texto": "Qual meu poder secreto?",
+    "lacunas": 1
+  },
+  {
+    "id": 16,
+    "texto": "Qual é a dieta do momento?",
+    "lacunas": 1
+  },
+  {
+    "id": 17,
+    "texto": "O que Vin Diesel comeu no jantar?",
+    "lacunas": 1
+  },
+  {
+    "id": 18,
+    "texto": "Quando Faraó se manteve irredutível, Moisés invocou uma praga de _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 19,
+    "texto": "Como estou mantendo minha atual relação amorosa?",
+    "lacunas": 1
+  },
+  {
+    "id": 20,
+    "texto": "Dizem que no Carandiru se trocava 10 maços de cigarro por _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 21,
+    "texto": "Qual é o cúmulo da porquice?",
+    "lacunas": 1
+  },
+  {
+    "id": 22,
+    "texto": "O Museu de Arte Moderna acabou de lançar uma exibição interativa sobre _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 23,
+    "texto": "No novo filme da Disney, Hanna Montana enfrenta _____ pela primeira vez.",
+    "lacunas": 1
+  },
+  {
+    "id": 24,
+    "texto": "Depois do terremoto, Dilma levou _____ para o Haiti.",
+    "lacunas": 1
+  },
+  {
+    "id": 25,
+    "texto": "No próximo Natal, Papai Noel dará _____ para a criança que se comportar.",
+    "lacunas": 1
+  },
+  {
+    "id": 26,
+    "texto": "A vida dos índios mudou para sempre quando os portugueses lhes apresentaram _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 27,
+    "texto": "O novo programa do governo para crianças carentes é _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 28,
+    "texto": "Talvez ela tenha nascido assim, ou talvez ela seja _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 29,
+    "texto": "Em seus momentos finais, Michael Jackson pensou em _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 30,
+    "texto": "Brancos gostam de _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 31,
+    "texto": "Por que eu estou todo dolorido?",
+    "lacunas": 1
+  },
+  {
+    "id": 32,
+    "texto": "Um jantar a luz de velas seria incompleto se _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 33,
+    "texto": "O que eu preciso trazer do passado para convencer que eu sou um mágico poderoso?",
+    "lacunas": 1
+  },
+  {
+    "id": 34,
+    "texto": "Ligue já para 0800-0000 e peça o seu _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 35,
+    "texto": "O passeio escolar foi um fiasco devido a _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 36,
+    "texto": "Qual o melhor amigo de uma mulher?",
+    "lacunas": 1
+  },
+  {
+    "id": 37,
+    "texto": "Luciano Huck, realize meu sonho que é _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 38,
+    "texto": "Quando for presidente, criarei o ministério de _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 39,
+    "texto": "O que meus pais estão escondendo de mim?",
+    "lacunas": 1
+  },
+  {
+    "id": 40,
+    "texto": "O que se melhora com a idade?",
+    "lacunas": 1
+  },
+  {
+    "id": 41,
+    "texto": "_____: Bom até a última gota.",
+    "lacunas": 1
+  },
+  {
+    "id": 42,
+    "texto": "Tenho 99 problemas, mas _____ não é um deles.",
+    "lacunas": 1
+  },
+  {
+    "id": 43,
+    "texto": "O novo reality da Record tem 12 celebridades decadentes vivendo com um _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 44,
+    "texto": "O que minha vó acharia perturbador, mas ao mesmo tempo elegante?",
+    "lacunas": 1
+  },
+  {
+    "id": 45,
+    "texto": "Durante o sexo, costumo pensar sobre _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 46,
+    "texto": "O que causou o fim do meu último namoro?",
+    "lacunas": 1
+  },
+  {
+    "id": 47,
+    "texto": "Que som é esse?",
+    "lacunas": 1
+  },
+  {
+    "id": 48,
+    "texto": "_____. É assim que eu quero morrer.",
+    "lacunas": 1
+  },
+  {
+    "id": 49,
+    "texto": "Estou grudento por causa de _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 50,
+    "texto": "O próximo brinde do Mc Lanche feliz é _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 51,
+    "texto": "No céu tem _____ à vontade.",
+    "lacunas": 1
+  },
+  {
+    "id": 52,
+    "texto": "Não sei quais serão as armas da terceira guerra mundial, mas a Quarta guerra será com _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 53,
+    "texto": "Para conseguir sexo grátis eu só preciso de _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 54,
+    "texto": "_____. Testado pelas crianças, aprovado pelas mães.",
+    "lacunas": 1
+  },
+  {
+    "id": 55,
+    "texto": "Não consigo dormir a noite por causa de _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 56,
+    "texto": "O que ajuda o Obama a relaxar?",
+    "lacunas": 1
+  },
+  {
+    "id": 57,
+    "texto": "Assim acaba o Mundo. Não com uma explosão, mas com _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 58,
+    "texto": "Chega no Brasil o novo musical da Broadway chamado _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 59,
+    "texto": "Antropólogos recentemente descobriram uma nova tribo primitiva que cultua _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 60,
+    "texto": "Antes de matá-lo, Mr. Bond, preciso lhe mostrar _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 61,
+    "texto": "Estudos mostram que os ratos de laboratório são mais efetivos quando são expostos a _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 62,
+    "texto": "Daqui a pouco na SporTV 3, campeonato mundial de _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 63,
+    "texto": "Quando for bilionário, organizarei uma festa para comemorar os _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 64,
+    "texto": "Guerra! Serve para _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 65,
+    "texto": "_____ me deixa com gases incontroláveis.",
+    "lacunas": 1
+  },
+  {
+    "id": 66,
+    "texto": "Idosos têm cheiro de _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 67,
+    "texto": "O que vou deixar de fazer na quaresma?",
+    "lacunas": 1
+  },
+  {
+    "id": 68,
+    "texto": "A ciência está reconhecendo os poderes curativos da _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 69,
+    "texto": "Os EUA, por meio de aviões, lançou _____ às crianças do Afeganistão.",
+    "lacunas": 1
+  },
+  {
+    "id": 70,
+    "texto": "O que o técnico Tite prefere?",
+    "lacunas": 1
+  },
+  {
+    "id": 71,
+    "texto": "Estava comendo e encontrei _____ no meu Yakisoba.",
+    "lacunas": 1
+  },
+  {
+    "id": 72,
+    "texto": "Hoje eu bebi para esquecer _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 73,
+    "texto": "_____. Toca aqui irmão!",
+    "lacunas": 1
+  },
+  {
+    "id": 74,
+    "texto": "Dilma gosta de comer _____ recheado com _____.",
+    "lacunas": 2
+  },
+  {
+    "id": 75,
+    "texto": "E o prêmio _____ do ano vai para _____!",
+    "lacunas": 2
+  },
+  {
+    "id": 76,
+    "texto": "Passo 1: _____. Passo 2: _____. Passo 3: Lucrar.",
+    "lacunas": 2
+  },
+  {
+    "id": 77,
+    "texto": "É verdade, eu matei _____. E sabe como foi? com uma _____.",
+    "lacunas": 2
+  },
+  {
+    "id": 78,
+    "texto": "Para meu próximo truque, vou tirar _____ da minha _____.",
+    "lacunas": 2
+  },
+  {
+    "id": 79,
+    "texto": "Quando usei crack e estava muito louco, _____ se transformou em _____.",
+    "lacunas": 2
+  },
+  {
+    "id": 80,
+    "texto": "_____ é um caminho sem volta que leva para _____.",
+    "lacunas": 2
+  },
+  {
+    "id": 81,
+    "texto": "Em um mundo devastado por _____ no único conforto é _____.",
+    "lacunas": 2
+  },
+  {
+    "id": 82,
+    "texto": "Eu realmente nunca entendi _____ até encontrar _____.",
+    "lacunas": 2
+  },
+  {
+    "id": 83,
+    "texto": "Faça um poema de 3 versos (haiku).",
+    "lacunas": 3
+  },
+  {
+    "id": 84,
+    "texto": "_____ + _____ = _____.",
+    "lacunas": 3
+  },
+  {
+    "id": 85,
+    "texto": "9 entre 10 médicos dizem que _____ 2 vezes ao dia previne câncer.",
+    "lacunas": 1
+  },
+  {
+    "id": 86,
+    "texto": "Um vidente disse que minha vida será cheia de _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 87,
+    "texto": "Eu achei _____ perdido embaixo do sofá.",
+    "lacunas": 1
+  },
+  {
+    "id": 88,
+    "texto": "Uma nova prática médica envolve colocar _____ dentro de _____.",
+    "lacunas": 2
+  },
+  {
+    "id": 89,
+    "texto": "O novo Iphone é tão inovador que agora é possível _____ com ele.",
+    "lacunas": 1
+  },
+  {
+    "id": 90,
+    "texto": "A nova moda deste verão é _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 91,
+    "texto": "Quando eu era criança, sonhava em ser _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 92,
+    "texto": "É muito ruim quando você abre a geladeira e tudo o que tem para comer é _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 93,
+    "texto": "Rumores dizem que o próximo Windows vai vir com _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 94,
+    "texto": "É mais desagradável _____ do que _____ em uma reunião.",
+    "lacunas": 2
+  },
+  {
+    "id": 95,
+    "texto": "O que eu gosto mais do meu emprego é _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 96,
+    "texto": "De acordo com uma superstição romena, você deve _____ antes de ir para cama, senão _____ acontece com você.",
+    "lacunas": 2
+  },
+  {
+    "id": 97,
+    "texto": "Mantenha seus amigos perto, mas seus _____ mais perto ainda.",
+    "lacunas": 1
+  },
+  {
+    "id": 98,
+    "texto": "O que fez eu pegar aids?",
+    "lacunas": 1
+  },
+  {
+    "id": 99,
+    "texto": "_____. Todas as crianças maneiras estão fazendo isso.",
+    "lacunas": 1
+  },
+  {
+    "id": 100,
+    "texto": "Eu daria tudo para ficar 10 minutos sozinho com _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 101,
+    "texto": "E na fazenda tinha _____. ia - ia - ô.",
+    "lacunas": 1
+  },
+  {
+    "id": 102,
+    "texto": "Te amar é fácil, porque você é _____.",
+    "lacunas": 1
+  },
+  {
+    "id": 103,
+    "texto": "E a moral da estória é _____.",
+    "lacunas": 1
+  }
+]
