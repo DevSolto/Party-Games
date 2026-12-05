@@ -8244,5 +8244,400 @@
       "constrangedora"
     ],
     "classificacao": 18
+  },
+  {
+    "id": 901,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de chegar na Parada às 10h e só ir embora quando a polícia mandar?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 902,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de dar um close errado e cair no meio da pista?",
+    "tags": [
+      "zoeira",
+      "constrangedora"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 903,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de decorar a coreografia inteira da Pabllo antes do Carnaval?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 904,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de se montar de drag só pra ganhar o lip sync da festa?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 905,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de mudar pra casa do crush depois do segundo encontro?",
+    "tags": [
+      "zoeira",
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 906,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ser amigo do ex, do ex do ex e do atual do ex?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 907,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter um grupo só pra fofocar quem pegou quem na cena?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 908,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de levar três horas pra escolher o look e chegar quando a festa acabou?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 909,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de soltar \"babado\", \"close\" e \"lacrou\" numa reunião de trabalho?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 910,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de usar uma gíria do pajubá errado e passar vergonha?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 911,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de abrir o Grindr na fila do mercado?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 912,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de dar match no app com alguém da própria família de amigos?",
+    "tags": [
+      "constrangedora",
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 913,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de descobrir que o date é ex da melhor amiga só no meio do jantar?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 914,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter um ex em cada bloco de Carnaval?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 915,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de perder o leque na pista e sofrer mais do que pelo último término?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 916,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de virar a \"mãe\" do rolê e adotar todo mundo que acabou de sair do armário?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 917,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ser a amiga hétero que grita mais alto na boate?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 918,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ir num show da Gloria Groove só pra pegar alguém?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 919,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de stalkear o Instagram da ex da namorada até 2016?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 920,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter uma playlist de diva pop pra cada fase do término?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 921,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de dar match só porque tinha uma bandeira bonita no perfil?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 922,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de sumir no dark room e voltar dizendo que foi buscar água?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 923,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de estar num trisal e ainda assim passar o Dia dos Namorados sozinho?",
+    "tags": [
+      "zoeira",
+      "absurda"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 924,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ir embora da festa com a drag da noite?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 925,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de apresentar o crush pra família como \"amigo da faculdade\"?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 926,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de errar o pronome de alguém e pedir desculpa por vinte minutos seguidos?",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 927,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de transformar o app de pegação em rede social de amizade?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 928,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de mandar foto sem rosto no app e ser reconhecido pela tatuagem?",
+    "tags": [
+      "picante",
+      "constrangedora"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 929,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de adotar dois gatos antes de assumir o namoro?",
+    "tags": [
+      "absurda"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 930,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de ter uma ex que hoje namora alguém da própria família?",
+    "tags": [
+      "absurda",
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 931,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de bater cabelo até travar o pescoço?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 932,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de pegar o mesmo boy que a amiga na mesma noite?",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 933,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de apresentar o date pra todo mundo antes de lembrar o nome dele?",
+    "tags": [
+      "zoeira",
+      "constrangedora"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 934,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de fazer a egípcia quando cruza com o ex na boate?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 935,
+    "tipo": "aponta",
+    "texto": "Quem aqui é mais capaz de gastar todo o acué da semana numa peruca?",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 936,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já saiu da Parada sem fazer ideia de onde estava o próprio celular!",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 937,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já abriu o app de pegação só pra ver quem da firma tava lá!",
+    "tags": [
+      "constrangedora"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 938,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já chorou ouvindo Liniker no Uber!",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
+  },
+  {
+    "id": 939,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já beijou mais numa noite de boate LGBT do que no ano inteiro!",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 940,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já fingiu que sabia dançar vogue!",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 0
+  },
+  {
+    "id": 941,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já mandou \"oi sumido\" às três da manhã!",
+    "tags": [
+      "picante"
+    ],
+    "classificacao": 16
+  },
+  {
+    "id": 942,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já ficou com ex de alguém dessa roda!",
+    "tags": [
+      "picante",
+      "constrangedora"
+    ],
+    "classificacao": 18
+  },
+  {
+    "id": 943,
+    "tipo": "maos",
+    "texto": "Mão pra cima quem já achou glitter no corpo uma semana depois da festa!",
+    "tags": [
+      "zoeira"
+    ],
+    "classificacao": 12
   }
 ]
