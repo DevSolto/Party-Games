@@ -147,6 +147,15 @@ export class Room {
   refill(p) {
     while (p.hand.length < HAND_SIZE) p.hand.push(this.drawWhite());
   }
+  // devolve as mãos de todos ao monte, embaralha e distribui de novo
+  reshuffleHands() {
+    const pool = this.whiteDeck.slice();
+    for (const p of this.players) {
+      pool.push(...p.hand);
+      p.hand = [];
+    }
+    this.whiteDeck = shuffle(pool);
+  }
 
   // ---- flow ----------------------------------------------------------
   configure(from, s = {}) {
@@ -191,6 +200,7 @@ export class Room {
     this.subs = [];
     this.winnerPid = null;
     this.winnerSub = null;
+    if (this.round > 1) this.reshuffleHands();
     for (const p of this.players) {
       p.submitted = null;
       this.refill(p);

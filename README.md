@@ -1,10 +1,11 @@
 # Party Games
 
-Jogos de festa para jogar presencialmente. PWA. O site é estático; só o Sem Noção usa um servidor de WebSocket.
+Jogos de festa para jogar presencialmente. PWA. O site é estático; o Sem Noção e o Golpe de Estado usam o servidor de WebSocket.
 
 - **Amigo Lixo**: uma carta por rodada, todo mundo aponta ao mesmo tempo pra quem é mais capaz daquilo. Quem levar mais dedo leva lixo. Quem chegar primeiro na meta é o Amigo Lixo da noite e paga a prenda. 3+ pessoas.
 - **História Cabeluda**: enigmas mórbidos. O narrador lê, o resto pergunta, só vale sim ou não. +18.
-- **Sem Noção**: complete a frase com a carta mais sem noção da mão; o juiz da rodada escolhe. Cada um no seu celular, numa sala com código. +18. É o único que precisa de servidor (WebSocket, em `server/`).
+- **Sem Noção**: complete a frase com a carta mais sem noção da mão; o juiz da rodada escolhe. Cada um no seu celular, numa sala com código. +18. Usa o servidor (WebSocket, em `server/`).
+- **Golpe de Estado**: blefe e dedução social com cargos de um golpe (Presidente, Coronel, Deputado, Espião, Juiz). Cada um tem 2 apoios escondidos, diz ser quem quiser e grita "Fake news!" pra contestar. Na contestação, o contestado escolhe a carta, mostra o celular pra mesa e desliza: direita = verdade, esquerda = blefe. 2 a 10 pessoas, cada um no seu celular. Regras e equivalências com o jogo clássico no botão "Colinha".
 
 ## Rodar
 
@@ -12,7 +13,7 @@ Jogos de festa para jogar presencialmente. PWA. O site é estático; só o Sem N
 npm install         # instala o site e o servidor
 npm run dev         # site :5173 + servidor do Sem Noção :3001 (abre no celular pelo IP da rede)
 npm run check       # valida as cartas e as histórias
-npm test            # partida do Sem Noção com bots, reconexão, queda rápida
+npm test            # Sem Noção com bots (reconexão, queda rápida) + partidas do Golpe de Estado com bots
 npm run build
 
 # Testar o Sem Noção sozinho: crie uma sala e encha de bots
@@ -29,8 +30,8 @@ npm run build && npm start   # http://localhost:3001
 
 - `src/App.tsx`: menu de jogos. Cada jogo abre em `#amigo-lixo` ou `#cabeluda`.
 - `src/games/<jogo>/`: cada jogo é autocontido (tela, componentes, dados, localStorage próprio).
-- `server/`: servidor do Sem Noção (Node + ws). Frases e complementos em `server/data/`.
-- Convite do Sem Noção: `/?c=CODIGO` abre direto o jogo com o código preenchido.
+- `server/`: servidor dos jogos online (Node + ws). Sem Noção em `game.js`, Golpe de Estado em `golpe.js`. Cada sala guarda o jogo dela; o cliente manda `game: 'golpe'` ao criar/entrar (sem isso é Sem Noção).
+- Convites: `/?c=CODIGO` abre o Sem Noção e `/?g=CODIGO` abre o Golpe de Estado, com o código preenchido.
 - Novo jogo: crie `src/games/<id>/App.tsx` recebendo `onSair` e adicione em `JOGOS` no `src/App.tsx`.
 
 ## Cartas do Amigo Lixo

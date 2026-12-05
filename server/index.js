@@ -4,6 +4,14 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join, extname, normalize } from 'node:path';
 import { WebSocketServer } from 'ws';
 import { Room, newCode, MAX_PLAYERS } from './game.js';
+import { GolpeRoom } from './golpe.js';
+import { LixoRoom, MAX_PLAYERS as LIXO_MAX } from './amigo-lixo.js';
+
+// Cada sala é de um jogo. Sem `game` na mensagem = Sem Noção (compatível com clientes antigos).
+const GAMES = { 'sem-nocao': Room, golpe: GolpeRoom, 'amigo-lixo': LixoRoom };
+const gameOf = (r) => r.game || 'sem-nocao';
+const GOLPE_MSGS = new Set(['act', 'challenge', 'block', 'pass', 'reveal', 'prove', 'keep']);
+const LIXO_MSGS = new Set(['choose', 'redraw', 'point', 'mark', 'confirm', 'next', 'skip', 'prenda']);
 
 const PORT = process.env.PORT || 3001;
 const here = dirname(fileURLToPath(import.meta.url));
@@ -101,8 +109,11 @@ wss.on('connection', (ws) => {
 
     if (m.t === 'create') {
       if (player) return;
-      const code = newCode(rooms);
-      const r = new Room(code, broadcast);
+      // modo demo (Golpe e Amigo Lixo): os bots combinam um código fixo
+      const want = String(m.code || '').toUpperCase();
+      const code = (m.game === 'golpe' || m.game === 'amigo-lixo') && /^[A-Z]{4}$/.test(want) && !rooms.has(want) ? want : newCode(rooms);
+      const Cls = GAMES[m.game] || Room;
+      const r = new Cls(code, broadcast);
       rooms.set(code, r);
       attach(r, r.addPlayer(m.name));
       return;
@@ -110,9 +121,9 @@ wss.on('connection', (ws) => {
     if (m.t === 'join') {
       if (player) return;
       const r = rooms.get(String(m.code || '').toUpperCase());
-      if (!r) return fail('Sala não encontrada.');
-      if (r.phase !== 'lobby') return fail('A partida já começou.');
-      if (r.players.length >= MAX_PLAYERS) return fail('Sala cheia.');
+      if (!r || gameOf(r) !== (m.game || 'sem-nocao')) return fail('Sala não encontrada.');
+      if (r.phase !== 'lobby' && !r.lateJoin) return fail('A partida já começou.');
+      if (r.players.length >= (r.game === 'amigo-lixo' ? LIXO_MAX : MAX_PLAYERS)) return fail('Sala cheia.');
       attach(r, r.addPlayer(m.name));
       return;
     }
@@ -120,13 +131,23 @@ wss.on('connection', (ws) => {
       if (player) return;
       const r = rooms.get(String(m.code || '').toUpperCase());
       const p = r?.byToken(String(m.token || ''));
-      if (!r || !p) return send({ t: 'gone' });
+      if (!r || !p || p.left || gameOf(r) !== (m.game || 'sem-nocao')) return send({ t: 'gone' });
       attach(r, p);
       return;
     }
 
     if (!room || !player) return;
     let err = null;
+    if (room.game === 'amigo-lixo' && LIXO_MSGS.has(m.t)) {
+      err = room.handle(player, m);
+      if (err) fail(err);
+      return;
+    }
+    if (room.game === 'golpe' && GOLPE_MSGS.has(m.t)) {
+      err = room.handle(player, m);
+      if (err) fail(err);
+      return;
+    }
     switch (m.t) {
       case 'settings':
         room.configure(player, m);
@@ -187,4 +208,4 @@ setInterval(() => {
   }
 }, 20_000);
 
-server.listen(PORT, '0.0.0.0', () => console.log(`Sem Noção server on :${PORT}`));
+server.listen(PORT, '0.0.0.0', () => console.log(`Party Games server on :${PORT}`));

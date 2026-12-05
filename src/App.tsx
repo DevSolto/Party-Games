@@ -4,8 +4,11 @@ import { AnimatePresence, motion } from 'motion/react';
 const Cabeluda = lazy(() => import('./games/cabeluda/App'));
 const AmigoLixo = lazy(() => import('./games/amigo-lixo/App'));
 const SemNocao = lazy(() => import('./games/sem-nocao/App'));
+const Golpe = lazy(() => import('./games/golpe/App'));
+const GolpeDemo = lazy(() => import('./games/golpe/Demo'));
+const LixoDemo = lazy(() => import('./games/amigo-lixo/Demo'));
 
-type Id = 'amigo-lixo' | 'cabeluda' | 'sem-nocao';
+type Id = 'amigo-lixo' | 'cabeluda' | 'sem-nocao' | 'golpe' | 'golpe-demo' | 'amigo-lixo-demo';
 
 const JOGOS: {
   id: Id;
@@ -19,7 +22,7 @@ const JOGOS: {
     id: 'amigo-lixo',
     nome: ['Amigo', 'Lixo'],
     frase: 'Uma carta, todo mundo aponta. Quem levar mais dedo, leva lixo.',
-    info: '3+ pessoas · apontar e votar',
+    info: '3+ pessoas · online ou num celular só · juiz rotativo',
     cor: '#c6f03a',
     corTexto: '#0e0e0e',
   },
@@ -39,13 +42,27 @@ const JOGOS: {
     cor: '#39d26b',
     corTexto: '#0e0e0e',
   },
+  {
+    id: 'golpe',
+    nome: ['Golpe de', 'Estado'],
+    frase: 'Blefe, fake news e conchavo. Diga que é quem quiser, conteste quem mente. O último no poder vence.',
+    info: '2 a 10 pessoas · cada um no seu celular · blefe',
+    cor: '#3a86ff',
+    corTexto: '#f2f0ea',
+  },
 ];
 
 const ler = (): Id | null => {
-  const h = location.hash.replace(/^#\/?/, '');
+  const h = location.hash.replace(/^#\/?/, '').split('?')[0];
   if (JOGOS.some((j) => j.id === h)) return h as Id;
+  if (h === 'golpe-demo') return h; // partida só de bots, pra assistir
+  if (h === 'amigo-lixo-demo') return h; // você + bots, pra testar
   // link de convite do Sem Noção: /?c=CODIGO
   if (!h && new URLSearchParams(location.search).has('c')) return 'sem-nocao';
+  // convite do Amigo Lixo online: /?l=CODIGO
+  if (!h && new URLSearchParams(location.search).has('l')) return 'amigo-lixo';
+  // convite do Golpe de Estado: /?g=CODIGO
+  if (!h && new URLSearchParams(location.search).has('g')) return 'golpe';
   return null;
 };
 
@@ -68,7 +85,7 @@ export default function App() {
     location.hash = id;
   };
   const sair = () => {
-    // limpa hash e ?c= do convite, sem empilhar histórico
+    // limpa hash e ?c= / ?g= / ?l= do convite, sem empilhar histórico
     history.replaceState(null, '', location.pathname);
     setJogo(null);
   };
@@ -80,6 +97,12 @@ export default function App() {
           <Cabeluda onSair={sair} />
         ) : jogo === 'sem-nocao' ? (
           <SemNocao onSair={sair} />
+        ) : jogo === 'amigo-lixo-demo' ? (
+          <LixoDemo onSair={sair} />
+        ) : jogo === 'golpe-demo' ? (
+          <GolpeDemo onSair={sair} />
+        ) : jogo === 'golpe' ? (
+          <Golpe onSair={sair} />
         ) : (
           <AmigoLixo onSair={sair} />
         )}

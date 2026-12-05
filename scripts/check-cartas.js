@@ -1,6 +1,6 @@
-// Valida src/data/cartas.json: campos, ids únicos, tags conhecidas.
+// Valida server/data/amigo-lixo.json (cartas do Amigo Lixo, usadas pelo site e pelo servidor): campos, ids únicos, tags conhecidas.
 import { readFileSync } from 'node:fs';
-const data = JSON.parse(readFileSync(new URL('../src/games/amigo-lixo/cartas.json', import.meta.url), 'utf8'));
+const data = JSON.parse(readFileSync(new URL('../server/data/amigo-lixo.json', import.meta.url), 'utf8'));
 const TAGS = new Set(['zoeira', 'constrangedora', 'absurda', 'picante', 'pesada']);
 const ids = new Set();
 const textos = new Set();

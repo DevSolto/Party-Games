@@ -13,7 +13,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host",
     "start": "npm --prefix server start",
-    "test": "npm --prefix server test",
+    "test": "npm --prefix server test && node server/test/golpe-bots.js && node server/test/lixo-bots.js",
     "check": "node scripts/check-cartas.js && node scripts/check-historias.js",
     "frases": "node scripts/importar-frases.js",
     "postinstall": "npm --prefix server install --no-audit --no-fund"

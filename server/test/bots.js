@@ -7,7 +7,7 @@ import WebSocket from 'ws';
 const here = dirname(fileURLToPath(import.meta.url));
 const PORT = 3999;
 const srv = spawn(process.execPath, [join(here, '../index.js')], { env: { ...process.env, PORT }, stdio: 'inherit' });
-await new Promise((r) => setTimeout(r, 600));
+await new Promise((r) => setTimeout(r, 2500));
 
 function bot(name) {
   const ws = new WebSocket(`ws://localhost:${PORT}/ws`);
@@ -57,17 +57,29 @@ try {
   assert.equal(host.state.players.length, 4);
 
   let rounds = 0;
+  let kept = null; // cartas que ficaram na mão de um jogador após jogar
+  let reshuffled = 0;
   while (host.state.phase !== 'ended') {
     await wait(() => bots.every((b) => b.state.phase === 'submitting' || b.state.phase === 'ended'), 'submitting');
     if (host.state.phase === 'ended') break;
     const judge = bots.find((b) => b.state.me.isJudge);
     assert.ok(judge, 'has judge');
+    const allIds = bots.flatMap((b) => b.state.me.hand.map((c) => c.id));
+    assert.equal(new Set(allIds).size, allIds.length, 'sem carta repetida entre mãos');
+    if (kept) {
+      const now = new Set(bots[1].state.me.hand.map((c) => c.id));
+      if (!kept.every((id) => now.has(id))) reshuffled++;
+    }
     const n = judge.state.black.lacunas;
     for (const b of bots) {
       if (b === judge) continue;
       assert.equal(b.state.me.hand.length, 10, 'hand size 10');
       b.send({ t: 'submit', cards: b.state.me.hand.slice(0, n).map((c) => c.id) });
     }
+    if (bots[1] !== judge) {
+      const n1 = bots[1].state.black.lacunas;
+      kept = bots[1].state.me.hand.slice(n1).map((c) => c.id);
+    } else kept = bots[1].state.me.hand.map((c) => c.id);
     // judge cannot submit
     judge.send({ t: 'submit', cards: judge.state.me.hand.slice(0, n).map((c) => c.id) });
     await wait(() => judge.state.phase === 'judging', 'judging');
@@ -90,6 +102,8 @@ try {
   const top = Math.max(...host.state.players.map((p) => p.score));
   assert.equal(top, 3);
   console.log(`OK: partida completa em ${rounds} rodadas`);
+  assert.ok(rounds < 2 || reshuffled > 0, 'mãos reembaralhadas entre rodadas');
+  console.log(`OK: mão reembaralhada em ${reshuffled} de ${rounds - 1} trocas de rodada`);
 
   // rejoin
   const ana = host;
